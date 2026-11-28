@@ -1,6 +1,8 @@
 # D-CS: The Sedenion Engine
 ## A Zero-Free-Parameter Prime-Hash Architecture for Semantic Field Compression
 
+> **Oops: (Clean House, 2026-11-28).** Several headline claims of this document (sigma self-organising to 1/2 by prime hash, the gnarl mean equal to A_PI, A_PI in six independent domains, CMB peaks at l = n(n+1), the named zero-divisor pair) were re-measured and FAIL; see `ValaQuenta/wiki/tier8_sedenion.md` (the claim table C1–C10) and the findings ledger X-74…X-76. The text below is kept as written.
+
 **Author:** Cody Michael Allison  
 **Date:** 2026-06-10 — Third Age  
 **Status:** First Complete Draft  
