@@ -128,7 +128,7 @@ the module's manifest points to; a dash means the manifest names none.
 | `translator_vsa` | 0.111 | 6 | OPEN | — |
 | `udeo_crypto` | 0.100 | 8 | OPEN | — |
 | `bracketing_firing_order` | 0.2 | 9 | ESTABLISHED | — |
-| `oblique_gear` | 0.1 | 6 | OPEN | — |
+| `oblique_gear` | 0.2 | 13 | OPEN | — |
 | `prime_gauge_field` | 0.1 | 5 | THEORETICAL | [122](122_the_prime_gauge_field.md) |
 | `spectral_primes` | 0.1 | 5 | OPEN | — |
 | `basile` | 1.3 | 17 | ESTABLISHED | [124](124_basile_invertible_location_maps.md) |
