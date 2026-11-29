@@ -1,5 +1,7 @@
 # 123 — σ_RB Mass-Gap Calibration: Three Sigmas, and What Does Not Conflate
 
+> **RETRACTED 2026-11-28 (ACA-001).** Where this page calls Δ "the mass gap" or "the BAO residue", read: the rounding residue of d*. The σ-conflation findings stand. The text below is kept exactly as written. There is no derivation of the Yang–Mills mass gap in this project: Δ = Ω − d*·ln 10 = 0.000707 is the rounding residue of d* (0.246 against 0.2463072) and no BAO quantity enters it. Record: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md) · autopsy: `ValaQuenta/archive/ACA-001_bao_mass_gap/README.md` · removed wording: [`INFRACTIONS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
+
 > d* faces (all four are needed to chart ln(10) in Universal Native Space):  
 >   d*         = 0.24600          the value the code runs with (Boundary, σ_ζ=½ plane)  
 >   d*_taut    = 0.246307201473  A_π/ln10, the Flow (radial unit)  

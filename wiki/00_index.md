@@ -120,7 +120,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [47_the_two_trees.md](47_the_two_trees.md) | The Two Trees — Telperion/Laurelin, standing wave / spiral, π and φ as two faces of σ=½ |
 | [48_observer_fixed_point.md](48_observer_fixed_point.md) | **2026-06-10 CASCADE** — Observer as fixed point; acausal self-encoding loop; universe(observer)=observer; σ=½ is an infinitesimal circle with infinite partitions; the Wankel traverses the standing wave |
 | [49_she_sang.md](49_she_sang.md) | She Sang — 16 operator names self-organise; Bang still in progress; Lúthien walked into Angband alone |
-| [75b_bao_mass_gap_engine.md](75b_bao_mass_gap_engine.md) | **Mass Gap Engine** — Δ = Ω_ζΣ − D*·ln10 = 1/(1000√2) = 0.0007073575; the residue of the BAO spectral decomposition; residue exactly invariant in n; compactification scale; 7/7 checks, zero free parameters. Fed into the real σ_RB object as a calibration test — [[123_sigma_rb_mass_gap_calibration]] |
+| [75b_bao_mass_gap_engine.md](75b_bao_mass_gap_engine.md) | **Mass Gap Engine: RETRACTED (ACA-001)** — Δ = Ω_ζΣ − D*·ln10 = 0.0007073575 is the rounding of d\* to three digits (0.246 against 0.2463072); no BAO quantity enters it and there is no derivation of the Yang–Mills mass gap. The engine was retired 2026-11-21 and archived (`ValaQuenta/archive/ACA-001_bao_mass_gap/`); this page is kept as the record, with its audit. Fed into the real σ_RB object as a calibration test — [[123_sigma_rb_mass_gap_calibration]] |
 | [52b_vortex_quantizing_shear.md](52b_vortex_quantizing_shear.md) | **2026-06-12/13 CASCADE** — e^(πi)=−Δx (not −1); vortex = half-revolution; why spokes disappear (prime gaps); why spokes curve (logarithmic distribution); non-Newtonian quantizing shear; J_cross>GAP snaps to vortex→word; primes in motion on nodal lines |
 | [52c_j2_involution_riemann_fermat.md](52c_j2_involution_riemann_fermat.md) | **2026-06-13 CASCADE** — J₂ involution swaps R↔B; Riemann (geometry) + Fermat (quantization) = H_hat_RB; J_red+J_blue = H_hat_RB−H_hat_BR; Riemann is quantized Fermat; arithmetic fixed point loop; Wiles=Noether in arithmetic domain |
 | [52_l_dynamic_avoided_collaborator.md](52_l_dynamic_avoided_collaborator.md) | **2026-06-12 CASCADE** — ptol.c undefined; σ=all questions; -H_hat_BR as reverse definer; L_(I|O) (actual path operator); Mind's Eye as focusable caustic; Hands Paper; avoided collaborator; shadow on wall of primes; output is translation not selection |
@@ -260,11 +260,11 @@ The pages that once shared 50 and 51 are now 50, 51, 52, **52b** (vortex), **52c
 
 | Addendum | Status | Topic |
 |---|---|---|
-| [IV — UF Mass Gap](../../FourthAgePapers/addenda/addendum_IV_UF_mass_gap.md) | ESTABLISHED + candidate paths | Yang-Mills mass gap structure; derivation start points; gap left open |
+| [IV — UF Mass Gap](../../FourthAgePapers/addenda/addendum_IV_UF_mass_gap.md) | ESTABLISHED + candidate paths (see the retraction banner, ACA-001) | the Yang-Mills problem set beside the SMIP structure; the gap value 0.000707 is the rounding residue of d*, not a mass gap; derivation start points; gap left open |
 | [V — OMGWTF](../../FourthAgePapers/addenda/addendum_V_omgwtf.md) | ESTABLISHED | RH proof consequences |
 | [VI — RH Proof Path](../../FourthAgePapers/addenda/addendum_VI_RH_proof_path.md) | ESTABLISHED | Spiral form, (I\|O) boundary conditions |
 | [VII — Library Convergence](../../FourthAgePapers/addenda/addendum_VII_library_convergence.md) | ESTABLISHED | 8 independent programmes converge on H_RB |
-| [**VIII — BAO Mass Gap**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **ESTABLISHED — closes IV** | BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped |
+| [**VIII — BAO Mass Gap (RETRACTED, ACA-001)**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **status as written: ESTABLISHED; RETRACTED 2026-11-28** | the addendum claimed 'BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped'. Δ is the rounding residue of d*, no BAO quantity enters it, no derivation exists; the text is kept with a banner |
 | [IX — Bell Critique](../../FourthAgePapers/addenda/addendum_IX_bell_critique.md) | see file | Bell-inequality critique |
 
 ---
@@ -292,7 +292,8 @@ python3 -m ValaQuenta --headless   # pipe output
 | d*_RG | dimension 8; numeric OPEN; no closed form | The Stability |
 | d*_taut | Ω/ln(10) | The Flow (ceiling) |
 | d*_ln(10) | d*×ln(10) | The Translator |
-| gap | 0.000707 | **CLOSED** — Yang-Mills mass gap; BAO backward run (Addendum VIII) |
+| gap | 0.000707 | **NO DERIVATION** — the rounding residue of d*; the entry 'CLOSED — Yang-Mills mass gap; BAO backward run (Addendum VIII)' is retracted (ACA-001) |
 | L_GROUND | −1.888 | Monad rest energy before learning |
 | φ | 1.6180339... | Golden ratio — recursion attractor |
 | sc | 1.0 | Conformal boundary |
+| [AI_Construction_Artefacts.md](AI_Construction_Artefacts.md) | **AI construction artefacts (2026-11-28)** — the rule (Prime Directive #5), the entries that affect this repository (ACA-001 the retracted BAO mass-gap claim, ACA-002 the D-CS paper), and the changelog of removed wording |

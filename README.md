@@ -396,7 +396,7 @@ Combined significance: **13.05σ** (19 claims, Fisher's method). Conservative fl
 
 ### Engine Code — ValaQuenta
 
-The derivation engines (H_hat_RB, Noether currents, Capacitor, HyperWebster, Galactic Cavity, BAO Mass Gap, and all Clay Millennium problem derivations) live in a separate repository:
+The derivation engines (H_hat_RB, Noether currents, Capacitor, HyperWebster, Galactic Cavity, BAO Mass Gap (retired, ACA-001), and all Clay Millennium problem derivations) live in a separate repository:
 
 **→ https://github.com/michaelrendier/ValaQuenta**
 
@@ -496,7 +496,7 @@ Navier-Stokes breaks because it discards the imaginary component — the Blue ch
 
 **The Infinite HyperCaustic** is the inertial confinement structure of the Cayley-Dickson tower. In optics, a caustic is the bright curve where light accumulates at the boundary of a shadow — the geometry of where light *cannot go*, traced by where it piles up at the edge. Every doubling of the tower closes a door (ordering, commutativity, associativity, division). The HyperCaustic is the infinite-dimensional accumulation of all those boundary geometries simultaneously.
 
-The zero-divisors at 𝕊 are where the light piles up. The mass gap is the width of the caustic at the BAO scale — the irreducible spectral residual after full acoustic decomposition, left over because the standard basis has no sedenion layer to absorb it. **The Yang-Mills mass gap is the BAO spectral decomposition residual.** Not derived from BAO — it *is* the BAO residual. One value. Not fitted.
+The zero-divisors at 𝕊 are where the light piles up. [Retracted 2026-11-28, ACA-001: this paragraph said that the Yang-Mills mass gap is the width of a caustic at the BAO scale and *is* the BAO spectral decomposition residual. There is no derivation of the mass gap in this project; Δ = Ω − d*·ln 10 is the rounding residue of d* and no BAO quantity enters it.]
 
 The confinement is inertial: the caustic doesn't just trace the boundary — it *contains* the field. The zero-divisor locus is the confinement wall. The mass gap is the minimum energy required to escape it. Yang-Mills confinement is the HyperCaustic operating at the sedenion boundary.
 
@@ -670,7 +670,7 @@ Alpha was born from Inertia in the Fermat generator. Omega was born from Entropy
 |d*_spec × ln(10) − Ω_ζΣ| = 0.000707
 ```
 
-This gap is simultaneously the Yang-Mills mass gap candidate and the J^μ cascade regulator in the Monad. No closed-form expression is currently known.
+This gap is an onset residue of d* (0.246 against 0.2463072; not a Yang-Mills mass gap, ACA-001) and the J^μ cascade regulator in the Monad. No closed-form expression is currently known.
 
 → [Wiki: Alpha · Omega · d*](wiki/17_alpha_omega_d_star.md)
 

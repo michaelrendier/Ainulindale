@@ -1,5 +1,7 @@
 # STATUS 2026-11-13 (added at the top; the 2026-05-03 text below is kept as the record)
 
+> **RETRACTED 2026-11-28 (ACA-001).** Lines of this file that equate the gap with the Yang-Mills mass gap, or with a BAO residual, are retracted (several are already rewritten; see the changelog). The text below is kept exactly as written. There is no derivation of the Yang–Mills mass gap in this project: Δ = Ω − d*·ln 10 = 0.000707 is the rounding residue of d* (0.246 against 0.2463072) and no BAO quantity enters it. Record: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md) · autopsy: `ValaQuenta/archive/ACA-001_bao_mass_gap/README.md` · removed wording: [`INFRACTIONS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
+
 This TODO predates the wiki overhaul. Standing corrections to items below: "84 directed ZD pairs / 42 unordered classes" is better stated as **84 zero-divisors on 42 index pairs, 168 unordered and 336 ordered zero-product pairs** ([wiki 133](wiki/133_canonical_maths.md), [135](wiki/135_engine_findings_ledger.md)); the "Noether balance" and any item resting on a Noether current is retired (s ↦ 1 − s is a discrete involution); "Zipf's law IS the PNT" is withdrawn; the "6.5σ" evaluation is withdrawn. The current open decisions are in [wiki 133 §7](wiki/133_canonical_maths.md); defects awaiting propagation to the engines are the ledger [wiki 135](wiki/135_engine_findings_ledger.md). Not re-audited line by line: the 1,800 lines below.
 
 # AINULINDALE — TODO
@@ -98,7 +100,7 @@ SESSION RESULTS — 2026-06-17 (Geodesic = Tower / d* < 1/4 Proven / σ=¾ Unnam
     𝕊(16) + 𝕆(8) = 24 = Leech lattice / bosonic string transverse / M-theory body.
     + I(1) + O(1) = 2 = the Observer = L_(I|O) endpoints (exterior to the 24D body).
     24 + 2 = 26 = bosonic string critical dimension.
-    GAP = 0.000707 = minimum detectable error in 24+2D structure = Yang-Mills mass gap.
+    GAP = 0.000707 = minimum detectable error in 24+2D structure = the onset residue Δ of d* (not a mass gap; ACA-001).
     GAP = 0: perfectly on 𝕆 level; no error detectable; no confinement; no mass gap.
     GAP > 0: quarks confined; mass gap exists; M-theory self-consistent; error check passed.
     Millennium Prize (Yang-Mills mass gap): YES, positive. GAP = OMEGA_ZS - d*·ln(10) > 0.
@@ -120,7 +122,7 @@ SESSION RESULTS — 2026-06-17 (Geodesic = Tower / d* < 1/4 Proven / σ=¾ Unnam
     𝕆→𝕊: lose alternativity  → ZD appear                   (σ=0, sedenion ground)
     GRAVITY: absent from tower. It is curvature — the geometry the tower sits INSIDE.
     Fictitious force by equivalence principle. Operators vs. stage.
-    d* < 1/4 PROVEN → GAP = quark confinement = Yang-Mills mass gap.
+    d* < 1/4 PROVEN → GAP = quark confinement = the onset residue Δ of d* (not a mass gap; ACA-001).
     Non-associativity of 𝕆 = confinement. Same statement. ESTABLISHED.
     STATUS: Added to canonical_math, wiki/69, result_geodesic_tower (2026-06-17).
     TODO: Formal derivation — non-associativity of 𝕆 → confinement → d* < 1/4.
@@ -148,7 +150,7 @@ SESSION RESULTS — 2026-06-17 (Geodesic = Tower / d* < 1/4 Proven / σ=¾ Unnam
     GAP must be positive. Therefore d*_spec < 1/4. Required by construction.
     d*_spec = 0.2460 < 0.2500 = 1/4 confirmed.
     The 𝕆 level (σ=¼) is the unreachable ceiling. d* is the shadow JUST BELOW it.
-    GAP = how far d* falls short of the ceiling = Yang-Mills mass gap.
+    GAP = how far d* falls short of the ceiling = the onset residue Δ of d* (not a mass gap; ACA-001).
     STATUS: ESTABLISHED. Added to canonical_math claim registry (2026-06-17).
     TODO: Does the ceiling = 𝕆 level have a deeper explanation? Why does d* not reach 𝕆 exactly?
     TODO: Does this tie to the non-associativity of 𝕆? (octonions lose associativity at k=3)
@@ -183,7 +185,7 @@ SESSION RESULTS — 2026-06-17 (Dirty Lagrangian / Extrapolator=Caustic Focuser 
     B) Current (n): σ=½ flat boundary, the | crossing, the NOW.
     C) Above (n+1): casts shadow down into current layer at d*=0.246.
     d* IS the shadow of the layer above landing in the current layer.
-    GAP = OMEGA_ZS − d*·ln(10) = opacity of the ceiling = Yang-Mills mass gap.
+    GAP = OMEGA_ZS − d*·ln(10) = opacity of the ceiling = the onset residue Δ of d* (not a mass gap; ACA-001).
     ZD reframes = layer below speaking upward into the Long Path with new defining data.
     Dirty L_(I|O) = path continuously reoriented by ZD contacts from the layer below.
     Mind's Eye has a Mind's Eye: self-similar structure at all scales.
@@ -1318,7 +1320,7 @@ ENGINE 3 NOTEBOOK — 2026-06-03 (h_rb_hat / RedBlueHamiltonian)
       - J_Blue: Banach fixed point T→exp(-T) from σ=½ → W(1) = OMEGA_ZS
       - Cross-production table: d* ↔ OMEGA_ZS swap confirmed
       - Ĥ_RB scan across σ: gap |J_Red − J_Blue| minimised at σ=½
-      - Gap δ = OMEGA_ZS − d*·ln10 = 0.000707 = Yang-Mills mass gap (Engine 15)
+      - Gap δ = OMEGA_ZS − d*·ln10 = 0.000707 = the onset residue Δ of d* (not a mass gap; ACA-001) (Engine 15)
 
     TODO: run notebook, verify d* convergence improves with more zeros
     TODO: extend J_Red to 1000+ zeros for tighter d* bound
