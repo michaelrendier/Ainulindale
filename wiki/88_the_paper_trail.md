@@ -33,7 +33,7 @@ the ear is valved, not identified. The retraction is kept in place in the manual
 
 **4. Then the fix was wrong too.** The first replacement was a rank test, and the author's objection was iterate-while-modify one level up
 ([86](86_the_16d_oscilloscope.md) §4): the test drifts silently until the internal span covers ker(L_a). A lock is the seizure arriving earlier; the fix is an **epoch**: freeze the
-field with a content stamp, measure the datum, date the mutation with `bearing()`. The bounded case is the phase loop of [85](85_the_apex_path.md) §2. Engine `angular_rank/`, 12 equations, notebook 15/15 clean.
+field with a content stamp, measure the datum, date the mutation with `bearing()`. The bounded case is the phase loop of [85](85_the_apex_path.md) §2. Engine `angular_rank/`, 15 equations (12 until 2026-11-29; ACA-010 added three nulls), notebook re-executed clean.
 
 **5. The algebra says it was never avoidable.** (0, b)(0, d) = (−d*b, 0): every product of two upper-half elements lands in the lower half
 (0/256, 0/1024, 0/4096 closed, [87](87_the_boundary_lever.md)). Reading: "the overseer has no private workspace": iterate-while-modify is forced by the algebra and you can only date the write

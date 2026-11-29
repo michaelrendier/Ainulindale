@@ -110,7 +110,7 @@ the module's manifest points to; a dash means the manifest names none.
 | `l_io_photon_path` | 0.2 | 6 | THEORETICAL | [82](82_l_io_photon_path.md) |
 | `archimedes_screw` | 0.3 | 29 | THEORETICAL | [83](83_the_archimedes_screw.md) |
 | `box_kite` | 0.4 | 20 | ESTABLISHED | [84](84_the_box_kite_debugger.md) |
-| `angular_rank` | 0.1 | 12 | ESTABLISHED | — |
+| `angular_rank` | 0.2 | 15 | THEORETICAL | — |
 | `scale` | 0.2 | 13 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
 | `units` | 0.1 | 4 | ESTABLISHED | [97](97_units_as_the_equation_index.md) |
 | `add_scale_sign` | 0.3 | 7 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
