@@ -13,6 +13,7 @@
 - **ACA-001**: wiki 75b and 123 (the audit and the calibration of the retired engine) carry retraction banners; the index, overview and README rows that stated a derived mass gap are rewritten; the engine is archived in ValaQuenta.
 - **ACA-002**: `AgeThird/D-CS_Paper.md` and wiki 27 carry banners; findings X-74 to X-77 in the ledger (wiki 135).
 - **ACA-010**: `wiki/86_the_16d_oscilloscope.md` §5 and `88_the_paper_trail.md` carry notes (the null for 'internal' is 0, the old reportable flag, 0.4020 re-measured as 0.385 and equal to its shuffled null); the overview row is synchronised.
+- **ACA-011**: `wiki/56`, `03` and `07` carry a bracketed note that Δ ≈ 1/(1000√2) is a near match inside the input uncertainty (Δ is the rounding of the typed d*).
 - **ACA-009**: `wiki/CS_SIGMA_EVALUATION.md` carries a note on the P2 number ("high p is confirmation"; follows the assumed M/L).
 - **ACA-006**: `wiki/03_inversion_engine.md` carries a banner (J_N has order 4 and no fixed point; the unit circle is invariant).
 - **ACA-007**: `wiki/07_berry_keating_engine.md` carries a banner (the xp operator has a continuous spectrum; the 0.000707 gap is the rounding of d*).

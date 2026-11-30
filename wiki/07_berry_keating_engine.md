@@ -26,7 +26,7 @@ quantities are held and evaluated.
 ```
 d*_spec · ln 10  =  0.5664359…
 Ω_ζΣ             =  0.5671432…
-gap              =  0.000707357533…   (≈ 1/(1000√2))
+gap              =  0.000707357533…   (≈ 1/(1000√2): a near match inside the input uncertainty, 2026-11-29, ACA-011)
 ```
 
 `d_star_gap_report` is computed with **d*_spec = 0.24600**, the measured
