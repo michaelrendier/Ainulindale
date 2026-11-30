@@ -129,6 +129,7 @@ the module's manifest points to; a dash means the manifest names none.
 | `udeo_crypto` | 0.100 | 8 | OPEN | — |
 | `bracketing_firing_order` | 0.2 | 9 | ESTABLISHED | — |
 | `oblique_gear` | 0.2 | 14 | OPEN | — |
+| `nightmare_group` | 0.1 | 25 | OPEN | [147](147_the_nightmare_group_engine.md) |
 | `prime_gauge_field` | 0.1 | 5 | THEORETICAL | [122](122_the_prime_gauge_field.md) |
 | `spectral_primes` | 0.1 | 5 | OPEN | — |
 | `basile` | 1.3 | 17 | ESTABLISHED | [124](124_basile_invertible_location_maps.md) |

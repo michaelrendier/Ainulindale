@@ -41,6 +41,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [144_bell_curve_statistics_engine.md](144_bell_curve_statistics_engine.md) | **2026-11-22** — The Bell Curve: one statistics, probability and statistical-mechanics engine; softmax is the canonical ensemble; verified against scipy |
 | [145_aizawa_attractor_engine.md](145_aizawa_attractor_engine.md) | **2026-11-24** — The Aizawa attractor engine: a rotation at constant rate d with a radial driver dr/dt = (z-b) r; fixed points on the axis; Lyapunov +0.085 |
 | [146_zeta_uns_path_engine.md](146_zeta_uns_path_engine.md) | **2026-11-24** — The zeta pathway in Universal Native Space: rotation with a signed radial driver, the spring, the driver as a sum over zero poles, the primes (prime spring, zero-spectrum spikes at ln p^k) |
+| [147_the_nightmare_group_engine.md](147_the_nightmare_group_engine.md) | **2026-11-30** — The Nightmare Group: the Monster and its 70 siblings, the 71 holomorphic c = 24 VOAs (Schellekens): the cited tables checked by independent computations (dim V₁ = N and h∨/k = (N−24)/24 for 69 of 69; Leech 196560 from θ; the Monster order and 15 primes from its 194 degrees; supersingular primes by genus), the slot map r = (N−24)/24 that places the 47 siblings on the Niemeier-gap residues {1, 11, 15}, the Fermat side from the files Cody listed; the Fermat reading OPEN; ACA-019 |
 
 ## Provenance & Citations
 
