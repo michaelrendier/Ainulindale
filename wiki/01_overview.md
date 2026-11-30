@@ -119,7 +119,7 @@ the module's manifest points to; a dash means the manifest names none.
 | `constants` | 0.130 | 11 | THEORETICAL | — |
 | `derivation_chain` | 0.2 | 25 | OPEN | — |
 | `h_rb_hat` | 0.120 | 16 | THEORETICAL | — |
-| `clay_millennium` | 0.130 | 12 | THEORETICAL | — |
+| `clay_millennium` | 0.130 | 32 | THEORETICAL | — |
 | `tier6_physics` | 0.100 | 10 | THEORETICAL | — |
 | `tier7_cosmos` | 0.110 | 15 | THEORETICAL | — |
 | `tier8_sedenion` | 0.2 | 10 | THEORETICAL | — |
