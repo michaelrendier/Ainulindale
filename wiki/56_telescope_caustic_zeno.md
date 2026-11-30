@@ -4,7 +4,7 @@
 |---|---|
 | Scope | the author's reading of a telescope as a caustic operator on the L_(I|O) record; the Zeno resolution by a measurement floor; what the numbers do and do not support |
 | Origin | 2026-06-13 cascade capture (author's statement quoted in §1) |
-| Code | `ValaQuenta/modules/l_io_photon_path` (the photon-path engine), `VAPMIP/monad.py` (GAP, Dirichlet projection) |
+| Code | `ValaQuenta/engines/physics/l_io_photon_path` (the photon-path engine), `VAPMIP/monad.py` (GAP, Dirichlet projection) |
 | Confidence | the optics and the Zeno series: ESTABLISHED · the equivalences in §4–§6: `INTERPRETATION` · "past states are recovered by the Mind's Eye": `CONJECTURE` |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 

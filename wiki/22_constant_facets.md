@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | four constants read as σ-facets of the RedBlue operator; π from the flat boundary; what the identities do and do not show |
-| Code | `ValaQuenta/modules/berry_keating`, `modules/h_rb_hat`; Listing 1 below is self-contained |
+| Code | `ValaQuenta/engines/riemann_and_primes/berry_keating`, `modules/h_rb_hat`; Listing 1 below is self-contained |
 | Confidence | the identities are ESTABLISHED mathematics; the claim that the constants are *outputs* of the operator is `THEORETICAL` and is not demonstrated (§6) |
 | Last verified | 2026-11-13: every identity in §§1–5 recomputed by Listing 1 |
 

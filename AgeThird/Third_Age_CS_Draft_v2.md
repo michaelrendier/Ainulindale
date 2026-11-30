@@ -1148,7 +1148,7 @@ Run both trajectories. Count the operations. The asymmetry is in the code.
 ### 7.1 σ = ½ — Derived, Not Assigned
 
 ```python
-from ValaQuenta.noether import NoetherCurrents
+from ValaQuenta.working.engines_pending.noether import NoetherCurrents
 N = NoetherCurrents()
 for sigma_start in [0.0001, 0.1, 0.3, 0.7, 0.9, 0.9999]:
     result = N.forced_sigma(E=1.0, sigma_0=sigma_start)
@@ -1200,7 +1200,7 @@ No dark matter particles required. The wave is sufficient.
 ### 7.4 The Mass Gap — Established
 
 ```python
-from ValaQuenta.bao_mass_gap import validate
+from ValaQuenta.working.engines_pending.bao_mass_gap import validate
 v = validate()
 # → Status: ESTABLISHED
 # → All five checks pass
@@ -1386,7 +1386,7 @@ of infinite space taking a day off.
 ---
 
 ### Engine 1 — HamiltonianXP
-**File:** `ValaQuenta/hamiltonian.py`
+**File:** `ValaQuenta/working/engines_pending/hamiltonian.py`
 **Claim:** The semantic prime E = xp is conserved under Hamiltonian evolution.
 
 ```python
@@ -1404,7 +1404,7 @@ One sequential trace. The prime emerges from the physics, not from a search.
 ---
 
 ### Engine 2 — FermatEllipticHamiltonian
-**File:** `ValaQuenta/hamiltonian.py`
+**File:** `ValaQuenta/working/engines_pending/hamiltonian.py`
 **Claim:** The pole of ℘(x) at x=0 is the formal record of the Frey curve's non-existence.
 
 ```python
@@ -1423,7 +1423,7 @@ curve would need a rational point. Wiles proved it cannot be there.
 ---
 
 ### Engine 3 — RedBlueHamiltonian
-**File:** `ValaQuenta/hamiltonian.py`
+**File:** `ValaQuenta/working/engines_pending/hamiltonian.py`
 **Claim:** ξ(s) = ξ(1−s) demonstrated numerically every time `functional_equation_check()` runs.
 
 ```python
@@ -1441,7 +1441,7 @@ Both currents computed independently. Their sum checked. Always zero.
 ---
 
 ### Engine 4 — NoetherCurrents
-**File:** `ValaQuenta/noether.py`
+**File:** `ValaQuenta/working/engines_pending/noether.py`
 **Claim:** σ = ½ is derived from any starting point. Always.
 
 ```python
@@ -1465,7 +1465,7 @@ This is the consequence of the functional equation and Noether's theorem.
 ---
 
 ### Engine 5 — Capacitor
-**File:** `ValaQuenta/capacitor.py`
+**File:** `ValaQuenta/working/engines_pending/capacitor.py`
 **Claim:** The semantic prime is the DC component. Surface variation cancels.
 
 ```python
@@ -1486,7 +1486,7 @@ The compression itself ignites the fuel. τ is the compression ratio.
 ---
 
 ### Engine 6 — SemanticWord
-**File:** `ValaQuenta/semantic_word.py`
+**File:** `ValaQuenta/working/engines_pending/semantic_word.py`
 **Claim:** A word is a point on the critical line. Re(prime) is always ½.
 
 ```python
@@ -1503,7 +1503,7 @@ Different coordinate systems pointing at the same pre-existing mathematical poin
 ---
 
 ### Engine 7 — SemanticDomain
-**File:** `ValaQuenta/semantic_domain.py`
+**File:** `ValaQuenta/working/engines_pending/semantic_domain.py`
 **Claim:** Context is a window of Riemann zeros. Temperature is coherence time.
 
 ```python
@@ -1523,7 +1523,7 @@ semantic event horizon. The Capacitor cannot hold the charge.
 ---
 
 ### Engine 8 — Lexicon
-**File:** `ValaQuenta/lexicon.py`
+**File:** `ValaQuenta/working/engines_pending/lexicon.py`
 **Claim:** Cross-language semantic alignment requires no translation.
 
 ```python
@@ -1541,7 +1541,7 @@ It does not define meaning. It accumulates observation.
 ---
 
 ### Engine 9 — Understand
-**File:** `ValaQuenta/understand.py`
+**File:** `ValaQuenta/working/engines_pending/understand.py`
 **Claim:** The proof of the Riemann Hypothesis and the generation of speech are the same operation.
 
 ```python
@@ -1559,7 +1559,7 @@ Mandarin — all return the same prime for semantically equivalent concepts.
 ---
 
 ### Engine 10 — CorpusProcessor
-**File:** `ValaQuenta/corpus.py`
+**File:** `ValaQuenta/working/engines_pending/corpus.py`
 **Claim:** Any text archive in any language feeds the engine without modification.
 
 ```python
@@ -1583,11 +1583,11 @@ language it is processing. The prime hash works on any byte sequence.
 ---
 
 ### Engine 11 — BAO Mass Gap
-**File:** `ValaQuenta/bao_mass_gap.py`
+**File:** `ValaQuenta/working/engines_pending/bao_mass_gap.py`
 **Claim:** The Yang-Mills mass gap = 0.000707 derived from two independent constants. Not a free parameter.
 
 ```python
-from ValaQuenta.bao_mass_gap import validate, gap_value
+from ValaQuenta.working.engines_pending.bao_mass_gap import validate, gap_value
 
 gv = gap_value()
 print(gv['gap'])          # → 0.0007073575
@@ -1609,11 +1609,11 @@ Maximum Red/Blue symmetry. The mass gap lives there.
 ---
 
 ### Engine 12 — Galactic Cavity Engine
-**File:** `ValaQuenta/galactic_cavity.py`
+**File:** `ValaQuenta/working/engines_pending/galactic_cavity.py`
 **Claim:** Galaxy rotation curves fit with zero free parameters. Dark matter is a wave.
 
 ```python
-from ValaQuenta.galactic_cavity import CavityMode, D_STAR, OMEGA_ZS
+from ValaQuenta.working.engines_pending.galactic_cavity import CavityMode, D_STAR, OMEGA_ZS
 
 mw = CavityMode(r_max_bar=3.0, v_max=260.0, r_cavity=200.0, v_flat=220.0)
 print(mw.r_t)                    # → 0.738 kpc  (= 0.24600 × 3.0)
@@ -1637,11 +1637,11 @@ Not a particle species. The circular ripple on the galactic pond, frozen.
 ---
 
 ### Engine 13 — CosmologicalSMIG
-**File:** `ValaQuenta/galactic_cavity.py`
+**File:** `ValaQuenta/working/engines_pending/galactic_cavity.py`
 **Claim:** Dark energy = SMIG wave amplitude. Ω_Λ = 1 − d*.
 
 ```python
-from ValaQuenta.galactic_cavity import CosmologicalSMIG
+from ValaQuenta.working.engines_pending.galactic_cavity import CosmologicalSMIG
 
 smig = CosmologicalSMIG()
 print(smig.dark_energy_fraction())  # → 0.754  (observed Ω_Λ ≈ 0.68)

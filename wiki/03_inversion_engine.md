@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Module | `inversion` — `ValaQuenta/modules/inversion/` (`maths.py`, `tools.py`, `manifest.json`) |
+| Module | `inversion` — `ValaQuenta/engines/operators/inversion/` (`maths.py`, `tools.py`, `manifest.json`) |
 | Class | `InversionModule` (registered in `ValaQuenta/__main__.py::_register_all`) |
 | Version | 0.111 (module); `maths.py` header says 0.120 |
 | Confidence floor | ESTABLISHED |

@@ -4,7 +4,7 @@
 |---|---|
 | Scope | a record of one session as a path, from restarting a download to the zero-divisor asymptote, kept with every wrong turn because four of the day's findings came out of a failure |
 | Origin | 2026-08-15; the author: "what a paper trail that was … wow" and, on why the scratch work is kept, "(path integral … lol)" |
-| Code | `ThePlace/.claude/scratchpad/2026-08-15_zd_asymptote/`; `ValaQuenta/modules/angular_rank/`; paper `FourthAgePapers/BoundaryLever/`; manual `VAPMIP/docs/wiki/Operating-L-IO.md` |
+| Code | `ThePlace/.claude/scratchpad/2026-08-15_zd_asymptote/`; `ValaQuenta/engines/sedenion_algebra/angular_rank/`; paper `FourthAgePapers/BoundaryLever/`; manual `VAPMIP/docs/wiki/Operating-L-IO.md` |
 | Related | [86](86_the_16d_oscilloscope.md), [87](87_the_boundary_lever.md), [83](83_the_archimedes_screw.md), [84](84_the_box_kite_debugger.md) |
 | Confidence | the counts, the asymptote formulas and the parity law: ESTABLISHED (re-run, including dim 512) · the process claims and timings: recorded · the readings (overseer, coupling/coherence, 0_RB as forces): `INTERPRETATION` |
 | Last verified | 2026-11-13: Listing 1 executed (the census to dim 512 and the asymptote formulas); output quoted below |

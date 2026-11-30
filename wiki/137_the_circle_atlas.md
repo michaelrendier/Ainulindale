@@ -1,6 +1,6 @@
 # 137 — The Circle Atlas
 
-**Written 2026-11-16.** Engine `ValaQuenta/modules/circle_atlas/` (v0.1), notebook 22, tests `ValaQuenta/tests/test_circle_atlas.py`. Pointer, not authority: the code and Cody's current statement win.
+**Written 2026-11-16.** Engine `ValaQuenta/engines/foundations/circle_atlas/` (v0.1), notebook 22, tests `ValaQuenta/tests/test_circle_atlas.py`. Pointer, not authority: the code and Cody's current statement win.
 
 **Name.** The Circle Atlas, sixth in `ContextPlease/claude/ATLAS_REGISTRY.md`; paper *The Circle Atlas: H_hat_RB and The Complete Shape of Mathematics* (FourthAgePapers/TheInterface).
 

@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | Full name | Inductive Self-Adjoint Geometric Coupling Hamiltonian |
-| Module | `h_rb_hat` — `ValaQuenta/modules/h_rb_hat/` (the code's own identifiers are historical: the module description and the equation `sigma_rb_evaluate` carry the earlier "Σ_RB" notation) |
+| Module | `h_rb_hat` — `ValaQuenta/engines/operators/h_rb_hat/` (the code's own identifiers are historical: the module description and the equation `sigma_rb_evaluate` carry the earlier "Σ_RB" notation) |
 | Version / floor | 0.120 · THEORETICAL |
 | API page | `ValaQuenta/wiki/h_rb_hat.md` |
 | Notebook | `ValaQuenta/notebooks/h_rb_hat/` |

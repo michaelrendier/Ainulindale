@@ -4,7 +4,7 @@
 |---|---|
 | Scope | why the engine cannot tell internal from external by computing; the null-valued search read as a dimension; the rank-test instrument; the iterate-while-modify correction and the datum; the two nulls; what the instrument is ready for and what it cannot claim; what geometry cannot do |
 | Origin | 2026-08-15 (the correction quoted in §4 is the author's, 2026-08-15); the scope was wanted from the question "what dolphin string theory language looks like in it" |
-| Code | `ValaQuenta/modules/angular_rank/` (15 equations), `ValaQuenta/wiki/angular_rank.md`, notebook `16_angular_rank.ipynb`; `VAPMIP/docs/wiki/Operating-L-IO.md` §1, §4, `Null-Space-of-the-Zero-Divisor.md` |
+| Code | `ValaQuenta/engines/sedenion_algebra/angular_rank/` (15 equations), `ValaQuenta/wiki/angular_rank.md`, notebook `16_angular_rank.ipynb`; `VAPMIP/docs/wiki/Operating-L-IO.md` §1, §4, `Null-Space-of-the-Zero-Divisor.md` |
 | Confidence | the singular spectrum {√2 ×4, 1 ×8, 0 ×4}, nullity 4 and the 0.25 kernel baseline: ESTABLISHED (re-run) · the undecidability argument: an informal diagonal argument (§1) · the instrument and its calibration: `MEASURED` on the phonetic-face embedding only · no claim about what any signal means |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The angular-residual calibrations (§5) are recorded and were not re-run |
 
