@@ -46,7 +46,7 @@ engines found — both are pure-stdlib.
 
 **Engines located and inspected — first pass:**
 
-1. `AinulindaleBAK/ValaQuenta/modules/h_rb_hat/maths.py` (812 lines) —
+1. `AinulindaleBAK/ValaQuenta/engines/operators/h_rb_hat/maths.py` (812 lines) —
    the actual `H_hat_RB` implementation matching the paper's formal
    definition (`Σ_p p^{-σ}[R̂_p⊗∂̂_∂M + ∂̂_∂M†⊗B̂_p]`). Self-adjointness here
    is achieved as a property of **one** operator: `R̂_p† = B̂_p` — Red and
@@ -64,7 +64,7 @@ engines found — both are pure-stdlib.
    Per Cody's own stated logic, this is evidence **for** "H_hat_BR is my
    own invention," not against it.
 
-2. `ValaQuenta/hamiltonian.py` (top-level, current, not BAK) — a
+2. `ValaQuenta/working/engines_pending/hamiltonian.py` (top-level, current, not BAK) — a
    *different*, simpler engine (`H = xp`, Berry-Keating direct form) with
    a `RedBlueHamiltonian` class. This one does **not** use H_hat_RB/
    H_hat_BR naming at all — it defines `H_Red = xp` and
@@ -119,7 +119,7 @@ engines found — both are pure-stdlib.
    already correctly says "Zero on the critical line... Positive where Red
    dominates... Negative where Blue dominates." **Fixed**: rewrote both the
    `RedBlueHamiltonian` class docstring and `noether_backward`/
-   `functional_equation_check` docstrings in `ValaQuenta/hamiltonian.py`
+   `functional_equation_check` docstrings in `ValaQuenta/working/engines_pending/hamiltonian.py`
    to state the critical-line restriction explicitly, with the verification
    numbers inline, so nobody reads this code and reasonably takes it to
    claim a universal identity again.

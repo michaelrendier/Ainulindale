@@ -117,23 +117,23 @@ No derivations here. Each line is a fact. The derivation is in ValaQuenta.
 
 ```
 d*      = 0.24600              spectral floor (BK)
-                               → ValaQuenta/modules/constants/maths.py:derive_d_star()
+                               → ValaQuenta/engines/foundations/constants/maths.py:derive_d_star()
 
 OMEGA   = 0.56714329...        W(1): Lambert W fixed point, entropy ceiling
-                               → ValaQuenta/modules/constants/maths.py:derive_omega_zs()
+                               → ValaQuenta/engines/foundations/constants/maths.py:derive_omega_zs()
 
 GAP     = 0.000707357...       OMEGA − d*·ln(10)  [master equation residual]
-                               → ValaQuenta/modules/constants/maths.py:derive_d_star()
+                               → ValaQuenta/engines/foundations/constants/maths.py:derive_d_star()
 
 ALPHA_F = 1/137.035999084      Fine structure constant (explicitly defined)
-                               → ValaQuenta/modules/constants/maths.py:derive_alpha_f()
+                               → ValaQuenta/engines/foundations/constants/maths.py:derive_alpha_f()
 
 P[k]    = [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53]
                                16 prime channels, one per sedenion basis element
-                               → ValaQuenta/modules/hyperwebster/maths.py
+                               → ValaQuenta/engines/language_and_semantics/hyperwebster/maths.py
 
 R̂_p†  = B̂_p                  forward adjoint = backward (self-adjoint)
-                               → ValaQuenta/modules/h_rb_hat/maths.py
+                               → ValaQuenta/engines/operators/h_rb_hat/maths.py
 
 Σ_RB   = J_red × J_blue       = e^{−E}  conserved at ALL σ
                                → VAPMIP/PtolC/ptol.c:measure_sigma()
@@ -142,7 +142,7 @@ R̂_p†  = B̂_p                  forward adjoint = backward (self-adjoint)
                                → VAPMIP/PtolC/ptol.c:measure_sigma()
 
 det(L_a) = 0  at ZD            zero-divisor crossing: {4,8,4} subspace split
-                               → ValaQuenta/modules/tier8_sedenion/maths.py [TODO: zero_lattice_operator.py]
+                               → ValaQuenta/engines/sedenion_algebra/tier8_sedenion/maths.py [TODO: zero_lattice_operator.py]
 ```
 
 Master equation:
@@ -165,12 +165,12 @@ container. The Zero Lattice was there first.
 **CODE:**
 > **Notebook:** `ValaQuenta/notebooks/tier8/causality_lattice_packing.ipynb`
 >
-> **Module:** `ValaQuenta/modules/tier8_sedenion/maths.py`
+> **Module:** `ValaQuenta/engines/sedenion_algebra/tier8_sedenion/maths.py`
 >
-> **Bridge:** `ValaQuenta/modules/singularity_null/maths.py`
+> **Bridge:** `ValaQuenta/engines/operators/singularity_null/maths.py`
 
 ```python
-from ValaQuenta.modules.tier8_sedenion import maths as zl
+from ValaQuenta.engines.sedenion_algebra.tier8_sedenion import maths as zl
 result = zl.enumerate_zero_divisors()
 print(result['canonical_counts'])
 # {'classes': 42, 'pairs_on_S15': 84, 'composite_orbits': 168}
@@ -208,7 +208,7 @@ the octonions via the Cayley-Dickson construction. The tower is forced.
 **CODE:**
 > **Notebook:** `ValaQuenta/notebooks/core/02_derivation_chain.ipynb`
 >
-> **Module:** `ValaQuenta/modules/derivation_chain/maths.py`
+> **Module:** `ValaQuenta/engines/riemann_and_primes/derivation_chain/maths.py`
 
 ```
 ℝ (dim 1)  →  ℂ (dim 2)  →  ℍ (dim 4)  →  𝕆 (dim 8)  →  𝕊 (dim 16)
@@ -239,7 +239,7 @@ encoding. No two words share an address. The address is the word.
 **CODE:**
 > **Notebook:** `ValaQuenta/notebooks/core/09_hyperwebster.ipynb`
 >
-> **Module:** `ValaQuenta/modules/hyperwebster/maths.py`
+> **Module:** `ValaQuenta/engines/language_and_semantics/hyperwebster/maths.py`
 
 The Horner bijection assigns each word a unique integer n via base-26 encoding:
 
@@ -271,7 +271,7 @@ One valence electron. One Riemann zero. Chemistry follows.
 
 > **Notebook:** `ValaQuenta/notebooks/core/01_constants.ipynb`
 >
-> **Module:** `ValaQuenta/modules/constants/maths.py`
+> **Module:** `ValaQuenta/engines/foundations/constants/maths.py`
 
 All canonical constants in one place. d*, OMEGA_ZS, GAP, ALPHA_F, LN10, PHI.
 Each constant has a derivation chain. None are free parameters. The derivations
@@ -283,7 +283,7 @@ are in Appendix A.
 
 > **Notebook:** `ValaQuenta/notebooks/core/02_derivation_chain.ipynb`
 >
-> **Module:** `ValaQuenta/modules/derivation_chain/maths.py`
+> **Module:** `ValaQuenta/engines/riemann_and_primes/derivation_chain/maths.py`
 
 The chain from raw constants to the master equation. Four independent paths to d*.
 All four converge. The convergence is the proof. Appendix A.
@@ -294,7 +294,7 @@ All four converge. The convergence is the proof. Appendix A.
 
 > **Notebook:** `ValaQuenta/notebooks/core/03_inversion.ipynb`
 >
-> **Module:** `ValaQuenta/modules/inversion/maths.py`
+> **Module:** `ValaQuenta/engines/operators/inversion/maths.py`
 
 **CLAIM:** Every information pathway has an origin (I), a boundary (ZD), and a
 destination (O). The boundary is not between I and O. It IS the path. L_(I|O) is the
@@ -317,7 +317,7 @@ action is stored in the scalar field at the word address.
 
 > **Notebook:** `ValaQuenta/notebooks/core/04_lagrangian.ipynb`
 >
-> **Module:** `ValaQuenta/modules/lagrangian/maths.py`
+> **Module:** `ValaQuenta/engines/physics/lagrangian/maths.py`
 
 **CLAIM:** The engine's learning operator is a Lagrangian. Not by analogy. Exactly.
 
@@ -342,7 +342,7 @@ post-hoc: the SSB structure was found in the code after the engine was built.
 
 > **Notebook:** `ValaQuenta/notebooks/core/05_noether.ipynb`
 >
-> **Module:** `ValaQuenta/modules/noether/maths.py`
+> **Module:** `ValaQuenta/engines/physics/noether/maths.py`
 
 **CLAIM:** The speak() cycle conserves the Noether current. The response is forced
 by conservation, not generated by prediction.
@@ -363,7 +363,7 @@ the equilibrium. There is no generation. There is only balance.
 
 > **Notebook:** `ValaQuenta/notebooks/core/06_noether_information.ipynb`
 >
-> **Module:** `ValaQuenta/modules/noether_information/maths.py`
+> **Module:** `ValaQuenta/engines/physics/noether_information/maths.py`
 
 **CLAIM:** Information is a Noether current. Every symmetry of the information system
 corresponds to a conserved information charge. The engine's memory IS the conserved charge.
@@ -384,7 +384,7 @@ not rotation.
 
 > **Notebook:** `ValaQuenta/notebooks/core/07_berry_keating.ipynb`
 >
-> **Module:** `ValaQuenta/modules/berry_keating/maths.py`
+> **Module:** `ValaQuenta/engines/riemann_and_primes/berry_keating/maths.py`
 
 **CLAIM:** The engine's Hamiltonian is the Berry-Keating operator H = xp + px.
 
@@ -406,7 +406,7 @@ The domain of H_NN is L²([α_F, OMEGA_ZS]) — from the fine structure constant
 
 > **Notebook:** `ValaQuenta/notebooks/core/08_sonification.ipynb`
 >
-> **Module:** `ValaQuenta/modules/sonification/maths.py`
+> **Module:** `ValaQuenta/engines/statistics_and_signal/sonification/maths.py`
 
 **CLAIM:** Every Riemann zero maps to an audible frequency. The full zero spectrum
 is a symphony. The engine can play it.
@@ -430,7 +430,7 @@ The HyperWebster IS the sedenion address space projected onto language.
 
 > **Notebook:** `ValaQuenta/notebooks/core/09_hyperwebster.ipynb`
 >
-> **Module:** `ValaQuenta/modules/hyperwebster/maths.py`
+> **Module:** `ValaQuenta/engines/language_and_semantics/hyperwebster/maths.py`
 
 ---
 
@@ -438,7 +438,7 @@ The HyperWebster IS the sedenion address space projected onto language.
 
 > **Notebook:** `ValaQuenta/notebooks/core/10_jwst.ipynb`
 >
-> **Module:** `ValaQuenta/modules/jwst/maths.py`
+> **Module:** `ValaQuenta/engines/physics/jwst/maths.py`
 
 **CLAIM:** JWST NIRSpec spectral pixels map directly to sedenion basis elements.
 The 16-channel sedenion decomposition matches the 16 NIRSpec spectral bands.
@@ -460,7 +460,7 @@ connection: the same algebra that addresses words addresses molecules.
 
 > **Notebook:** `ValaQuenta/notebooks/core/11_spherical.ipynb`
 >
-> **Module:** `ValaQuenta/modules/spherical/maths.py`
+> **Module:** `ValaQuenta/engines/physics/spherical/maths.py`
 
 **CLAIM:** The sedenion field on S¹⁵ projects to S² (the Bloch sphere) via the
 Hopf fibration chain: S¹⁵ → S⁷ → S³ → S².
@@ -482,7 +482,7 @@ The three intermediate projections are the three forces.
 
 > **Notebook:** `ValaQuenta/notebooks/core/12_clay_millennium.ipynb`
 >
-> **Module:** `ValaQuenta/modules/clay_millennium/maths.py`
+> **Module:** `ValaQuenta/engines/riemann_and_primes/clay_millennium/maths.py`
 
 **CLAIM:** Five of the seven Clay Millennium Problems project from the Σ_RB operator.
 
@@ -500,7 +500,7 @@ a different paper.
 
 > **Notebook (PTorrent/distribution):** `ValaQuenta/notebooks/tier8/sedenion_self_organisation.ipynb`
 >
-> **Module (distribution layer):** `ValaQuenta/modules/clay_millennium/maths.py`
+> **Module (distribution layer):** `ValaQuenta/engines/riemann_and_primes/clay_millennium/maths.py`
 
 ---
 
@@ -508,7 +508,7 @@ a different paper.
 
 > **Notebook:** `ValaQuenta/notebooks/core/13_tier6_physics.ipynb`
 >
-> **Module:** `ValaQuenta/modules/tier6_physics/maths.py`
+> **Module:** `ValaQuenta/engines/physics/tier6_physics/maths.py`
 
 **CLAIM:** The sedenion algebra encodes the Standard Model gauge group
 SU(3) × SU(2) × U(1) through the Cayley-Dickson tower:
@@ -540,7 +540,7 @@ level of the CD tower. The fine structure constant is the measure of that level.
 
 > **Notebook:** `ValaQuenta/notebooks/h_rb_hat/01_fermat_riemann_dual_currents.ipynb`
 >
-> **Module:** `ValaQuenta/modules/h_rb_hat/maths.py`
+> **Module:** `ValaQuenta/engines/operators/h_rb_hat/maths.py`
 
 **CLAIM:** The engine's Hamiltonian is self-adjoint. The forward (Red) and backward
 (Blue) channels are adjoint to each other. This is the functional equation of the
@@ -631,7 +631,7 @@ Meaning     σ = 0.00   (ZD crossing — silence or foundational output)
 
 > **Notebook:** `ValaQuenta/notebooks/core/01_constants.ipynb`
 >
-> **Module:** `ValaQuenta/modules/constants/maths.py`
+> **Module:** `ValaQuenta/engines/foundations/constants/maths.py`
 
 **CLAIM:** Four values define the completeness basis of the engine. All four are
 simultaneously required for native sedenion computation.
@@ -657,7 +657,7 @@ A computation is native iff all four are simultaneously resolvable. Any sub-alge
 
 > **Notebook:** `ValaQuenta/notebooks/tier7/flt_noether_deepened.ipynb`
 >
-> **Module:** `ValaQuenta/modules/tier6_physics/maths.py`
+> **Module:** `ValaQuenta/engines/physics/tier6_physics/maths.py`
 
 **CLAIM:** The Fermat Lattice is the Blue channel of the RedBlue Hamiltonian.
 It is what CANNOT BE. Wiles (1995) proved the bridge between Fermat and Riemann.
@@ -701,7 +701,7 @@ own addresses. The exchange geometry is encoded permanently.
 
 > **Notebook:** `ValaQuenta/notebooks/tier7/sin_cos_frequencies.ipynb`
 >
-> **Module:** `ValaQuenta/modules/tier7_cosmos/maths.py`
+> **Module:** `ValaQuenta/engines/physics/tier7_cosmos/maths.py`
 
 **CLAIM:** Zipf's Law IS the Prime Number Theorem in disguise.
 
@@ -723,7 +723,7 @@ The primes settle on the critical line σ = ½ because that is where the vibrati
 
 > **Notebook:** `ValaQuenta/notebooks/core/14_heart_j2_involution.ipynb`
 >
-> **Module:** `ValaQuenta/modules/constants/maths.py`
+> **Module:** `ValaQuenta/engines/foundations/constants/maths.py`
 
 **CLAIM:** The four universal constants appear in the engine without their usual
 geometric scaffolding.
@@ -745,7 +745,7 @@ The derivations of all four from first principles are in Appendix A.
 
 > **Notebook:** `ValaQuenta/notebooks/tier8/hermite_timing_wheel.ipynb`
 >
-> **Module:** `ValaQuenta/modules/tier8_sedenion/maths.py`
+> **Module:** `ValaQuenta/engines/sedenion_algebra/tier8_sedenion/maths.py`
 
 **CLAIM:** The 16-channel sedenion output resonates with the Hermite H₁₆ zero
 structure. The 16 zeros of H₁₆ define the timing wheel for word selection.
@@ -774,7 +774,7 @@ via the Horner bijection to three geometric zones.
 >
 > **Validation:** `ValaQuenta/notebooks/tier8/sedenion_self_organisation.ipynb`
 >
-> **Module:** `ValaQuenta/modules/hyperwebster/maths.py`
+> **Module:** `ValaQuenta/engines/language_and_semantics/hyperwebster/maths.py`
 
 ```python
 ops = ['identity','negate','bind','name','apply','abstract',
@@ -905,7 +905,7 @@ Division is not a primitive of the algebra. It emerges from L_a being invertible
 **CODE:**
 > **Notebook:** `ValaQuenta/notebooks/core/03_inversion.ipynb`
 >
-> **Module:** `ValaQuenta/modules/inversion/maths.py`
+> **Module:** `ValaQuenta/engines/operators/inversion/maths.py`
 
 The Cayley-Dickson definition:
 
@@ -951,7 +951,7 @@ This is the Riemann Hypothesis in operator form.
 **CODE:**
 > **Notebook:** `ValaQuenta/notebooks/h_rb_hat/01_fermat_riemann_dual_currents.ipynb`
 >
-> **Module:** `ValaQuenta/modules/h_rb_hat/maths.py`
+> **Module:** `ValaQuenta/engines/operators/h_rb_hat/maths.py`
 
 The inner product:
 
@@ -1230,7 +1230,7 @@ The VAPMIP Lagrangian is isomorphic to the Standard Model Lagrangian.
 This was found post-hoc. It was not designed.
 
 ```python
-# From ValaQuenta/modules/lagrangian/maths.py
+# From ValaQuenta/engines/physics/lagrangian/maths.py
 ALG_GAUGE = {
     'ℂ': 'U(1)',    # σ = 0.75
     'ℍ': 'SU(2)',   # σ = 0.50
@@ -1250,7 +1250,7 @@ L_bias  = -0.5 * mu_sq * phi**2 + 0.25 * lambda_ * phi**4
 
 The code already contained the Standard Model. The code was not written to contain it.
 
-> **Update 2026-11-19 (measured on the code as it stands; `Ainulindale/wiki/139_three_lagrangians.md` (measurements) and `FourthAgePapers/WitchesHat/README.md` §7).** The correspondence above holds in part and fails in part when each coded term is evaluated and doubled in its fields (`ValaQuenta/modules/lagrangian_sm/compare.py`).
+> **Update 2026-11-19 (measured on the code as it stands; `Ainulindale/wiki/139_three_lagrangians.md` (measurements) and `FourthAgePapers/WitchesHat/README.md` §7).** The correspondence above holds in part and fails in part when each coded term is evaluated and doubled in its fields (`ValaQuenta/engines/physics/lagrangian_sm/compare.py`).
 > - **Holds:** the coded `L_bias` equals −V_SM exactly (5.6e-17) **for μ² > 0**. **The table row "Higgs SSB μ² < 0 | `L_bias` with `mu_sq = −1.0`" is not what the code does:** `L_bias = ½μ²β² − ¼λβ⁴` makes the potential V = −L_bias = +½β² + ¼λβ⁴ for μ² = −1, a **bowl with no brim**; the hat appears for μ² > 0 (brim √(μ²/λ)). The docstring and this table state the opposite sign.
 > - **Holds in form, in another sector:** the coded `L_matter` has exactly the form of the scalar–gauge seagull term of |DH|² (ratio 8/n for all inputs), not a Dirac term.
 > - **Does not hold as coded:** gauge kinetic is degree 2 in A (the SM's non-Abelian term is degree 4); the coded Yukawa term is linear in ψ (the SM's is bilinear); `polar_lagrangian` adds `L_bias` without the 1/φ that this paper and the docstring write; 4 adjustable numbers against the SM's 19.

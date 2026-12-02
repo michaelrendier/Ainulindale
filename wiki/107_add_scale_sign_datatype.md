@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | the tier-0 floor Aff(1, ℝ) = ADD ⋊ (SCALE × SIGN) as a value type; its generators, word, fold, operations, firing order, `ASSWord`, Smith charts; the fast-inverse-square-root example; the reconstruction claim and its scope; three conjectures (J_green, the Two-Trees containment, string theory as the M ⟂ J residual); SIGN and the Noether-current direction |
-| Engines | `ValaQuenta/modules/add_scale_sign/` (value type + `EquationModule`; `ValaQuenta/wiki/add_scale_sign.md`); `GenerationalLineage/engine/add_scale_sign.py` (engine and decomposer tool, formerly under SedenionFactoralRelativity); decomposition maths (four-question test, roll-down) in `VAPMIP/add_scale_sign.py`; reference `.clauderc_canonical_maths` "ADD:SCALE:SIGN — the tier-0 datatype" |
+| Engines | `ValaQuenta/engines/foundations/add_scale_sign/` (value type + `EquationModule`; `ValaQuenta/wiki/add_scale_sign.md`); `GenerationalLineage/engine/add_scale_sign.py` (engine and decomposer tool, formerly under SedenionFactoralRelativity); decomposition maths (four-question test, roll-down) in `VAPMIP/add_scale_sign.py`; reference `.clauderc_canonical_maths` "ADD:SCALE:SIGN — the tier-0 datatype" |
 | Related | [95](95_the_scale.md), [92](92_ring_theory_spine.md), [61](61_up_down_not_forward_backward.md), `generational-lineage` skill §§0–3 |
 | Confidence | the group, the laws and the identities: ESTABLISHED (re-run, Listing 1) · the "word" u of a composite and the fold of a composite: a definition with a stated defect (§3) · the reconstruction claim: scoped (§9) · §10–§12: `THEORETICAL`, flagged |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The module's own self-tests were not re-run |

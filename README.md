@@ -331,7 +331,7 @@ Paper's Hands moves point by point toward O — it cannot see that it IS the pat
 
 ### 2026-07-21 — The Formal Engine: L_(I|O) as GR, the Boundary-Crossing Template
 
-L_(I|O) is no longer only the philosophical/geometric statement above — it now has a real, running, verified engine: `ValaQuenta/modules/l_io_photon_path/` (`ValaQuenta/wiki/l_io_photon_path.md`, `Ainulindale/wiki/82_l_io_photon_path.md`, `ValaQuenta/notebooks/core/18_l_io_photon_path.ipynb`).
+L_(I|O) is no longer only the philosophical/geometric statement above — it now has a real, running, verified engine: `ValaQuenta/engines/physics/l_io_photon_path/` (`ValaQuenta/wiki/l_io_photon_path.md`, `Ainulindale/wiki/82_l_io_photon_path.md`, `ValaQuenta/notebooks/core/18_l_io_photon_path.ipynb`).
 
 **H_hat_RB is renamed ∅_RB** — "The Null Operator," typed `0_RB` for keyboard availability but denoting the empty set, never the numeral zero (0 is a member of the value space and collapses "no value yet" into "computed to be zero"; ∅ cannot be confused with a result the way 0 can). ∅_RB *defines* a boundary/degenerate locus — the zero-divisor crossing, which is the **origin** a pathway is measured outward from (matching this section's own 2026-06-16 diagram above: I = ZD = origin, not endpoint). **L_(I|O) is the mechanism for how you actually cross that boundary once it's defined.**
 

@@ -49,7 +49,7 @@ SESSION RESULTS — 2026-06-25 (Zero Lattice / Two Trees / Paper Titles)
       J_red and J_blue sectors coincide after rotation. Zero free parameters.
       This IS the definition of what an angle is.
 
-    ENGINE: ValaQuenta/zero_lattice.py v0.100 (committed 2026-06-25)
+    ENGINE: ValaQuenta/working/engines_pending/zero_lattice.py v0.100 (committed 2026-06-25)
     NOTEBOOKS: ValaQuenta/ZeroLattice/00-03_*.ipynb
 
     TODO: Begin D-M paper structure with this title as the spine.
