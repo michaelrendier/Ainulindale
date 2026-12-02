@@ -5,9 +5,9 @@
 | Scope | what has to exist for two orthogonal relations to be turned into one another (an operator that squares to −1: i); why dot and cross are the real and imaginary parts and why only i knows the order; whether the forward operator Ĥ_RB and the return operator Ĥ_BR are orthogonal (the author's expectation) and what that condition is exactly; what the Inside-Out inversion J_N does to dot and cross |
 | Origin | the author, 2026-12-02: "the orthogonality needs a method to rotate between the two orthogonal relationships … that's why more meaning is found in i than in the real numbers. The RB vs BR … are not multiplications. They are the forward and backward pass … I would have expected the two Hamiltonian parts to be orthogonal to each other, necessitating the minus sign. Would you test this all please." |
 | Predecessors | [95](95_the_scale.md) (The Scale, the Smith-chart pairing), [61](61_up_down_not_forward_backward.md), [63](63_l_dynamic_is_action_is_thought.md), [64](64_l_dynamic.md), [82](82_l_io_photon_path.md), [99](99_emmy_noether.md); `VAPMIP/docs/wiki/J_red-J_blue-0_RB-Record.md` §9 (OP-1 to OP-5) |
-| Code | `ValaQuenta/Testing/test_orthogonality_and_i.py` (12 tests, all pass); the engine under test: `ValaQuenta/modules/inversion/maths.py` (`InversionMap`); the projection under test: `VAPMIP/PtolC/ptol.c` lines 232–345 (`project`, `measure_sigma`, `measure_gamma`) |
+| Code | `ValaQuenta/Testing/test_orthogonality_and_i.py` (15 tests, all pass); the engine under test: `ValaQuenta/modules/inversion/maths.py` (`InversionMap`); the projection under test: `VAPMIP/PtolC/ptol.c` lines 232–345 (`project`, `measure_sigma`, `measure_gamma`) |
 | Confidence | the algebra of §2–§4 (the tests are exact identities or exact counterexamples): ESTABLISHED (re-run) · "this is why the inside-out works": `INTERPRETATION` (the swap of dot and cross by i is exact; that it is the reason for the reported results is not tested) · "J_red and J_blue of ptol.c are the Hermitian and anti-Hermitian parts of one operator": an ASSIGNED reading, not shown (§5) |
-| Last verified | 2026-12-02: the test file executed, 12 passed; its printed output is quoted below |
+| Last verified | 2026-12-02: the test file executed, 15 passed; its printed output is quoted below |
 
 ## 1. How the tests were set up
 
@@ -85,6 +85,16 @@ This is the part of "inside-out" that the tests support: it reverses the order (
 
 Report, for a claimed orthogonality: the form used (real or complex Hilbert–Schmidt, Euclidean, correlation); the residual; the shared component; and what is missing: an even dimension (H1), a balance |H| = |K| (H3c), a shared period (H4), a handedness-reversing map (H5). Negative controls ship with the engine.
 
+## 10. Two orthogonal rotations on the sphere (added 2026-12-02, after the author's reading)
+
+The author: one rotation is about the axis defined by the equator; the other is a rotation *of* the axis, "not just the dual precession", a full rotation in the circle the axis is a diameter of. Read as: spin about the polar axis, and the axis itself swinging through a meridian circle. Tested (H6, H7a, H7b):
+
+- **J_N on the Riemann sphere is S4** `ESTABLISHED`. With |z| = 1 as the equator, J_N(z) = i/z̄ is the reflection through the equatorial plane (inversion: inside ↔ outside, south ↔ north) followed by a quarter turn **about the polar axis**: (x, y, h) → (−y, x, −h) to 10⁻¹² on 500 points. It is improper (det −1), order 4, and S4² is the half turn about the axis. Control: 1/z is not S4. So the θ + π/2 of the inversion is the rotation about the axis, and the r → 1/r is the equator reflection.
+- **The two rotations do not commute, and the third axis is their cross** `ESTABLISHED`. Rotation about the axis (Jz) and rotation of the axis (Jx) generate [Jx, Jy] = Jz (and cyclic): so(3) is the cross product. Two rotations about the *same* axis commute (control). This is the dot/cross structure of §3 one level up: the cross of two orthogonal rotations is the third rotation.
+- **A full turn of the axis in its own circle costs a minus sign** `ESTABLISHED`. For a spin-½ state, U(t) = exp(−itσ_y/2) gives U(2π) = −I and U(4π) = +I: the axis is back after 2π and the state is not. The same minus is the geometric (Berry) phase of carrying the axis once round **any great circle**: measured −3.141593 (π) for the great circle, −1.570796 for a circle at colatitude 60° (π(1 − cos 60°), not π: control). The great circle is the circle of which the axis is a diameter; the minus sign is its holonomy.
+
+What this does for the Ĥ_RB/Ĥ_BR question (INTERPRETATION): the forward pass R(θ) and the return pass R(−θ) of §4 are rotations in the same plane; the minus that separates them at θ = π/2 (Jᵀ = −J) is the same minus that a full great-circle turn of the axis leaves behind. Not tested: that the Witch's Hat brim (σ = ½) is this equator with the stereographic identification used here; the identification |z| = 1 ↔ equator is the standard one for the Riemann sphere, and J_N's own fixed circle |z| = 1 (§6) is that equator.
+
 ## Listing — the run
 
 ```
@@ -96,5 +106,5 @@ H3d forward/return rotations: orthogonal at +-pi/4, antiparallel at +-pi/2 (J^T 
 H4 normalised <cos_k, sin_(k^4)> for the 8 red shells, sigma=0.5: ['-0.045', '-0.056', '-0.044', '-0.039', '-0.018', '-0.017', '-0.015', '-0.014']
 H4 normalised <cos_k, sin_(k^4)> for the 8 red shells, sigma=1.0: ['-0.353', '-0.437', '-0.110', '+0.101', '+0.389', '+0.439', '+0.432', '+0.444']
 H5 J_N: dot scaled by +1/r^4, cross by -1/r^4, det<0; 1/z keeps the sign (control)
-12 passed
+15 passed
 ```
