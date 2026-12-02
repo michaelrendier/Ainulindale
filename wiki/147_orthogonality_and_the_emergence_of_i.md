@@ -5,9 +5,9 @@
 | Scope | what has to exist for two orthogonal relations to be turned into one another (an operator that squares to −1: i); why dot and cross are the real and imaginary parts and why only i knows the order; whether the forward operator Ĥ_RB and the return operator Ĥ_BR are orthogonal (the author's expectation) and what that condition is exactly; what the Inside-Out inversion J_N does to dot and cross |
 | Origin | the author, 2026-12-02: "the orthogonality needs a method to rotate between the two orthogonal relationships … that's why more meaning is found in i than in the real numbers. The RB vs BR … are not multiplications. They are the forward and backward pass … I would have expected the two Hamiltonian parts to be orthogonal to each other, necessitating the minus sign. Would you test this all please." |
 | Predecessors | [95](95_the_scale.md) (The Scale, the Smith-chart pairing), [61](61_up_down_not_forward_backward.md), [63](63_l_dynamic_is_action_is_thought.md), [64](64_l_dynamic.md), [82](82_l_io_photon_path.md), [99](99_emmy_noether.md); `VAPMIP/docs/wiki/J_red-J_blue-0_RB-Record.md` §9 (OP-1 to OP-5) |
-| Code | `ValaQuenta/Testing/test_orthogonality_and_i.py` (15 tests, all pass); the engine under test: `ValaQuenta/modules/inversion/maths.py` (`InversionMap`); the projection under test: `VAPMIP/PtolC/ptol.c` lines 232–345 (`project`, `measure_sigma`, `measure_gamma`) |
+| Code | `ValaQuenta/Testing/test_orthogonality_and_i.py` (19 tests, all pass); the engine under test: `ValaQuenta/modules/inversion/maths.py` (`InversionMap`); the projection under test: `VAPMIP/PtolC/ptol.c` lines 232–345 (`project`, `measure_sigma`, `measure_gamma`) |
 | Confidence | the algebra of §2–§4 (the tests are exact identities or exact counterexamples): ESTABLISHED (re-run) · "this is why the inside-out works": `INTERPRETATION` (the swap of dot and cross by i is exact; that it is the reason for the reported results is not tested) · "J_red and J_blue of ptol.c are the Hermitian and anti-Hermitian parts of one operator": an ASSIGNED reading, not shown (§5) |
-| Last verified | 2026-12-02: the test file executed, 15 passed; its printed output is quoted below |
+| Last verified | 2026-12-02: the test file executed, 19 passed; its printed output is quoted below |
 
 ## 1. How the tests were set up
 
@@ -95,6 +95,28 @@ The author: one rotation is about the axis defined by the equator; the other is 
 
 What this does for the Ĥ_RB/Ĥ_BR question (INTERPRETATION): the forward pass R(θ) and the return pass R(−θ) of §4 are rotations in the same plane; the minus that separates them at θ = π/2 (Jᵀ = −J) is the same minus that a full great-circle turn of the axis leaves behind. Not tested: that the Witch's Hat brim (σ = ½) is this equator with the stereographic identification used here; the identification |z| = 1 ↔ equator is the standard one for the Riemann sphere, and J_N's own fixed circle |z| = 1 (§6) is that equator.
 
+## 11. Hilbert–Schmidt: orthogonality of operators, with a moving pivot, and on the sedenions (added 2026-12-02)
+
+**The inner product.** For matrices (operators on a finite-dimensional space) ⟨A, B⟩ = tr(A†B) = Σᵢⱼ conj(aᵢⱼ) bᵢⱼ: the dot product of the two matrices read as long vectors. Its norm is the Frobenius norm, |A|² = the sum of the squared singular values (to 10⁻⁹ over 200 random matrices); it is unchanged by unitary changes of basis, ⟨UAV, UBV⟩ = ⟨A, B⟩ (H8). The Pauli matrices over √2 are an orthonormal basis of the 2×2 matrices (Gram matrix = identity to 10⁻¹²). It is the inner product §4 used: with it the Hermitian and the anti-Hermitian part of any operator are orthogonal. In infinite dimension the operators for which tr(A†A) is finite are the Hilbert–Schmidt operators.
+
+**A moving pivot is a different operator (H9).** A rotation Q about a pivot p is x ↦ Q(x − p) + p = Qx + (I − Q)p, written as the n×(n+1) matrix [Q | t], t = (I − Q)p.
+- Moving the pivot from q to p moves **every** point by the same vector (I − Q)(p − q) (to 10⁻¹²), of length 2 sin(θ/2)·|p − q| in a plane: 2|p − q| at a half turn. That length is **exactly the Hilbert–Schmidt distance** between the two operators (10⁻¹⁰), because only the translation column differs.
+- The matrix [Q | t] has orthonormal rows only when t = 0, i.e. when the pivot is the origin of the axes; off the origin it is not orthogonal, yet it still preserves every distance (10⁻¹²). So "is an orthogonal matrix" depends on where the zero is and "is an isometry" does not: two different types of orthogonality.
+
+**Forward and return with unequal pivots (H10).** For the forward pass R(θ) about A and the return R(−θ) about B:
+- ⟨[Q|t_A], [Qᵀ|t_B]⟩ = n cos 2θ + Aᵀ(I − Qᵀ)²B (10⁻¹⁰). At θ = π/4 the first term is 0 (§4), so forward and return are orthogonal only if the translation term vanishes, e.g. both pivots at the origin. Measured: 0 with the pivot at the origin; **−0.4142** with both pivots at (1, 0).
+- Forward then return about a different pivot leaves a net translation of 2 sin(θ/2)·|A − B| (10⁻¹⁰); with a shared pivot the return comes back exactly. The minus sign cancels the forward pass only if the zero is shared.
+
+**The sedenion left-multiplication matrices (H11).** The algebra is built by Cayley–Dickson doubling; the check on the construction is that **84** combinations eᵢ ± eⱼ give a singular L_a, which is the count the repository already records.
+- Elements to operators is an isometry: ⟨L_a, L_b⟩ = 16⟨a, b⟩ exactly, for sedenions too (each basis unit multiplies by a signed permutation, which is orthogonal). Orthogonal elements give Hilbert–Schmidt-orthogonal operators.
+- But L_a itself is an orthogonal matrix (LᵀL = |a|²I) only for the real, octonion (first half) and basis elements: defect |LᵀL/|a|² − I|_HS = 1.2×10⁻¹⁵. For random sedenions the defect is 0.72 at the minimum and 2.13 on average. The missing piece is the composition property |ab| = |a||b|; the zero divisors are the extreme case (L singular).
+
+So on one object there are two different orthogonalities: of the elements (preserved by the representation) and of each operator (lost outside the normed algebras). The Orthogonality Engine has to say which one it is testing.
+
+## 12. The figure (added 2026-12-02)
+
+`images/precession_chandler_svg.py` draws the rotation axis as a pen seen from the ecliptic north pole: precession (23.44°, 25,772 yr, clockwise, Wikipedia) plus the Chandler wobble (433 d, about 9 m = 0.29″, drawn counter-clockwise) as an epicycle, 4000×4000. In one precession cycle there are **21,739** loops, 0.15 px apart at that scale, so the true picture is a band; the loops are drawn **about 9,300 times** too large (45 px for 0.0048 px) and the caption says so. The loops are thin lines on a shaded envelope: zooming about 100× shows them crossing in a lattice. `--schematic` draws 40 loops so the rosette is visible to the eye. The precession path is in space and the Chandler wobble is polar motion in the body; the figure adds them as a deferent and an epicycle, as requested. The two SVGs are in `~/Pictures/precession_chandler/` (the 4 MB one is regenerated by the script, not committed).
+
 ## Listing — the run
 
 ```
@@ -106,5 +128,8 @@ H3d forward/return rotations: orthogonal at +-pi/4, antiparallel at +-pi/2 (J^T 
 H4 normalised <cos_k, sin_(k^4)> for the 8 red shells, sigma=0.5: ['-0.045', '-0.056', '-0.044', '-0.039', '-0.018', '-0.017', '-0.015', '-0.014']
 H4 normalised <cos_k, sin_(k^4)> for the 8 red shells, sigma=1.0: ['-0.353', '-0.437', '-0.110', '+0.101', '+0.389', '+0.439', '+0.432', '+0.444']
 H5 J_N: dot scaled by +1/r^4, cross by -1/r^4, det<0; 1/z keeps the sign (control)
-15 passed
+H7b Berry phase: great circle -3.141593 (pi = 3.141593); circle at colatitude 60 deg -1.570796 (pi(1-cos) = 1.570796)
+H10 HS(forward, return) at theta = pi/4: pivot at origin = 0; pivot (1,0) for both = -0.4142
+H11 HS isometry exact; orthogonality defect: basis/octonion elements 1.2e-15, random sedenions min 0.72 mean 2.13; zero-divisor combinations e_i +- e_j found: 84
+19 passed
 ```
