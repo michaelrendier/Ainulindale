@@ -115,8 +115,11 @@ THEORETICAL 112, OPEN 21, CONJECTURE 6, `COMPUTATIONAL` 1.
 
 ## 6. Adding an engine: the Full Engine Protocol
 
-An engine is not finished when its code runs. Six artifacts are required,
-because code alone is undiscoverable from a cold context.
+An engine is not finished when its code runs. Ten artifacts are required
+at build time (the rows below, 1 to 8 with 2b and 2c), because code alone is undiscoverable
+from a cold context. Rows 7 and 8 (added 2026-12-02 on Cody's instruction) are the
+images and the interactive visuals: they are made WITH the engine, not at the next
+Clean House.
 
 | # | Artifact | Where |
 |---|---|---|
@@ -128,6 +131,20 @@ because code alone is undiscoverable from a cold context.
 | 4 | ValaQuenta wiki page | `ValaQuenta/wiki/<name>.md`: file, class, claim, mechanism, confidence table |
 | 5 | `.clauderc_ValaQuenta` entry | `export CTX_<NAME>=…` and the name appended to `VALAQUENTA_ENGINE_INDEX` |
 | 6 | Toolbox page | `ValaQuenta/wiki/toolbox/NN_<name>.md`, generated from the registry; required for every new tool |
+| 7 | Documentation images | code flow chart `ValaQuenta/docs/flowcharts/<name>_flow.{png,svg}` (`tools/flowchart.py`, derived from the source by `ast`, nothing hand-drawn); gallery thumbnails `gallery/thumbs/<name>.jpg`, `gallery/thumbs/<name>_flow.png` and `gallery/thumbs/pages/*` (`gallery/build_thumbs.py`) |
+| 8 | Interactive gallery | `ValaQuenta/gallery/<dir>/{index.html, canvas2d_*.html, <x>.js, <x>.css, <x>_data.js, build_data.py, build_pages.py, serve_gallery.sh, favicon.png}`; every page recomputes its numbers in the browser and `V.check()`s them against `<x>_data.js` baked from the Python engine by `build_data.py` (`gallery/vq_lib/vq.js`; the page shows `self-check passed`) |
+
+Build order for rows 7-8 (each step is idempotent; run from the repo root, in the `.venv`):
+
+1. `python3 gallery/<dir>/build_data.py`, then `python3 gallery/<dir>/build_pages.py`
+2. `python3 gallery/standardize.py` (brings the pages to `vq_lib/vq.css`; skips pages carrying `<!--vq-std-->`)
+3. `python3 tools/flowchart.py` (the engine's flow chart), then `python3 gallery/build_thumbs.py` (needs headless Firefox and ImageMagick `convert`; the images are committed)
+4. Add the engine to `ENGINES` and `PURPOSE` in `gallery/build_index.py`, then `python3 gallery/build_index.py`
+5. Add `cp -r gallery/<dir> docs/_build/html/gallery/` to `.github/workflows/docs.yml` (the Pages deploy copies each gallery by name; a new one is not picked up automatically)
+6. In `ContextPlease/claude/galleries/build_index.py` add the directory to `_VQPORT` (a new directory raises `KeyError` until it has a port), then run it and `build_site.py` for the central michaelrendier.github.io index
+7. `python3 tools/doc_facts.py` and `python3 docs/gen_api.py`, `python3 docs/gen_listings.py` so no number in a README or wiki index is typed by hand
+
+Acceptance: the gallery opens from `serve_gallery.sh`, every page reports `self-check passed`, the flow chart names only functions that exist in the code, and a failing self-check is kept and diagnosed, never removed (Prime Directive #2).
 
 Standing rules from `registry.py`:
 
