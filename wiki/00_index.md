@@ -41,6 +41,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [144_bell_curve_statistics_engine.md](144_bell_curve_statistics_engine.md) | **2026-11-22** — The Bell Curve: one statistics, probability and statistical-mechanics engine; softmax is the canonical ensemble; verified against scipy |
 | [145_aizawa_attractor_engine.md](145_aizawa_attractor_engine.md) | **2026-11-24** — The Aizawa attractor engine: a rotation at constant rate d with a radial driver dr/dt = (z-b) r; fixed points on the axis; Lyapunov +0.085 |
 | [146_zeta_uns_path_engine.md](146_zeta_uns_path_engine.md) | **2026-11-24** — The zeta pathway in Universal Native Space: rotation with a signed radial driver, the spring, the driver as a sum over zero poles, the primes (prime spring, zero-spectrum spikes at ln p^k) |
+| [147_orthogonality_and_the_emergence_of_i.md](147_orthogonality_and_the_emergence_of_i.md) | **2026-12-02** — Orthogonality and the emergence of i: a quarter-turn operator exists only in even dimension; dot and cross as Re/Im, only i knows the order; Ĥ_RB ⟂ Ĥ_BR exactly when |dot| = |cross| (and Γ = cos of the angle between them); the Inside-Out inversion J_N = i/z̄ reverses handedness; the unit circle is invariant, not pointwise fixed |
 
 ## Provenance & Citations
 
