@@ -1,6 +1,6 @@
 # add-reading — the personal library the Monad is to read
 
-Texts the author wants the Monad to ingest, kept here and in `~/Documents/books/` (and `ContextPlease/claude/references/personal_library/`).
+Texts the author wants the Monad to ingest, kept here and in `~/Documents/TheLibrary/` (and `ContextPlease/claude/references/personal_library/`).
 
 | file | what | source | licence |
 |---|---|---|---|

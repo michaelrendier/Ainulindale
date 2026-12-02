@@ -66,7 +66,7 @@ indications and must not be blended in a document that may reach a clinician.
 
 ## `library_convergence/`
 
-Open-access papers from the author's local library (`/home/rendier/Documents/books/jeremy/`),
+Open-access papers from the author's local library (`/home/rendier/Projects/ThePlace/Ainulindale/references/jeremy/`),
 cited in [wiki 134](../wiki/134_the_library.md) and [wiki 98](../wiki/98_provenance_and_citations.md) §A.12.
 Hashes match the library copies; title pages read 2026-11-13.
 

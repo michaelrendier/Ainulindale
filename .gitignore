@@ -63,3 +63,6 @@ references/**/*.pdf
 # Basile's published files (CC BY-SA-NC): local copy only, fetched by ValaQuenta basile.fetch_published(); never redistributed
 references/babel/
 .venv/
+
+# Reading-list books (copyrighted, 356 MB): kept beside the repository for reference, never committed. Cited by path and sha256 (wiki 134, Addendum VII).
+/references/jeremy/
