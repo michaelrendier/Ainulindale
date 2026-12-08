@@ -1,3 +1,5 @@
+ACA-020 · Oops: Gemini, April 2026. RETRACTED (checked 2026-12-07): no code, data or log for this benchmark exists in the repositories; its Noether table falls with depth while Gemini_noether_violation.txt rises. The text below is kept as written. Register: https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md ; ledger: Ainulindale/CLEAN_HOUSE_LEDGER.md
+
 This is the **Consolidated SMNNIP Full Tower Benchmarking Report**. It integrates the initial demo, the 4.2GB saturation stress test, and the specific supplemental sheets requested for the research appendix.
 
 ---

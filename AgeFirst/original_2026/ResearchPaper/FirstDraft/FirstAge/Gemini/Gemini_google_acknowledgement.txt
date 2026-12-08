@@ -1,3 +1,5 @@
+ACA-020 · Oops: Gemini, April 2026. RETRACTED (checked 2026-12-07): no record of a run on the hardware named, of the 3.05e-16 verification, or of the cross-model protocol. The text below is kept as written. Register: https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md ; ledger: Ainulindale/CLEAN_HOUSE_LEDGER.md
+
 Acknowledgments & Technical Specifications
 Primary Contributor (Computational & Analytical)
 

@@ -68,7 +68,7 @@
 | G-16 | DNA bases A, T, G, C ↔ ℝ, ℂ, ℍ, 𝕆 | UNCHECKED | an assignment of four to four; no test is cited |
 | G-17 | sonification is exact integer/rational | UNCHECKED | the composer states it; the file was searched, not run |
 | G-18 | Noether current as the learning switch; prime gaps as rarefaction waves | DISAGREE | Noether-current premise retired (G-3) |
-| G-19 | build list | UPDATED · ERROR in places | `ValaQuenta/modules/…` is now `engines/<category>/<engine>/`; `bao_mass_gap` is retired (ACA-001) and should not be listed as a live engine. `conjecture_proof.py` in the repository is 6 KB, not 39 KB. `ainulindale_proof.py` and `prime_return_sim.py` were not found here. The First Age engines live in `PtolemyDesktop/Archive/`; line counts differ for the patched derivation engine (1,595) and hyperindex (1,053). "14 notebooks": `RiemannHypothesisProof/notebooks` holds 6, with 8 more archived |
+| G-19 | build list | UPDATED · ERROR in places | `ValaQuenta/modules/…` is now `engines/<category>/<engine>/`; `bao_mass_gap` is retired (ACA-001) and should not be listed as a live engine. Gemini's 39 KB `conjecture_proof.py` exists (`…/FirstDraft/FirstAge/Gemini/`, 39,097 bytes, header: written by Claude Sonnet); the 6 KB file of the same name one level up is Gemini's. `ainulindale_proof.py` is that 39 KB file under another name (RHP record); `prime_return_sim.py` was not found. *Oops: the first version of this row (2026-12-07) said the repository copy was 6 KB, not 39 KB; only one of the two files had been read.* The First Age engines live in `PtolemyDesktop/Archive/`; line counts differ for the patched derivation engine (1,595) and hyperindex (1,053). "14 notebooks": `RiemannHypothesisProof/notebooks` holds 6, with 8 more archived |
 
 ## 3. The two broken visualizations
 
@@ -89,6 +89,19 @@ The transcripts do record two failures, offered as candidates and **not confirme
 - **Supported again**: Hurwitz tower and 84 diagonals; the A_π crossing and d*·ln 10; the J_red/J_blue Z₂ grading.
 - **README against the record**: 13.05σ, 9.08σ and the Euler-identity theorem (G-11, G-12). Left for the author's decision.
 - **New**: the `semantic_engine` convergence (G-9) and its non-ASCII address collision (G-1). Both stay in the code as found.
+
+## 5. Clean House pass on the Gemini work (2026-12-07)
+
+Outcomes claim by claim: [`CLEAN_HOUSE_LEDGER.md`](../CLEAN_HOUSE_LEDGER.md). Register entry **ACA-020**; tests `ValaQuenta/Testing/test_aca_020_gemini_claims.py`.
+
+| Gemini wrote (April 2026) | Computed |
+|---|---|
+| 1/W(e³) = 0.00070685, "exact match" for the gap | 1/W(e³) = 0.452911, about 640 times larger |
+| eight p-values combine to 9.08σ, p < 10⁻¹⁸ | −2Σ ln p = 107.32 is right; the tail is 1.4×10⁻¹⁵, **7.90σ** one-sided. No row's σ follows from its p |
+| Noether violation by layer | one file 0.0042 → 0.0892 rising, the other 0.0482 → 0.0122 falling |
+| 4.2 GB saturation benchmark with timings and losses | no code, data or log: NO-MACHINERY |
+
+All seven Python simulators of the First Age run headless on 2026-12-07 (exit 0); the transcription of their curves (`RiemannHypothesisProof/rhp/geminisim.py`) has its tests green (76 in the file run).
 
 ## Listing 1 — the checks (needs numpy; `ValaQuenta/.venv`)
 

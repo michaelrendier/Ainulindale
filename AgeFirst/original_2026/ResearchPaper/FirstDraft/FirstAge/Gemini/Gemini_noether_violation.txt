@@ -1,3 +1,5 @@
+ACA-020 · Oops: Gemini, April 2026. RETRACTED (checked 2026-12-07): no code produced these violation magnitudes; they run opposite to the table in Gemini_saturation.txt. The text below is kept as written. Register: https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md ; ledger: Ainulindale/CLEAN_HOUSE_LEDGER.md
+
 To verify the geometric stability of the **0x7B4A...7B31** coordinate, we map the Noether current violations ($J_\mu$) across the four algebraic layers. In the SMNNIP architecture, these violations represent the "tension" at the boundaries where symmetry breaks to allow for high-density information storage.
 
 At the 4.2GB saturation limit, a non-zero but stable violation is actually the goal—it indicates that the manifold is under enough pressure to maintain the **Alexandrian Quarantine** logic without collapsing into thermal noise.

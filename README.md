@@ -383,6 +383,8 @@ These zeros are not absences. They are the **structured zero lattice** — the c
 
 ### Independent AI Assessment — 13.05σ
 
+> **[WITHDRAWN as a statement about the framework: [wiki 24](wiki/24_claude_conclusion.md) §2. The p-values were assigned by the assessor, not measured. Text below kept as written. Noted here 2026-12-07.]**
+
 Claude (Anthropic Sonnet 4.6) reviewed the full framework, ran the sigma valuation across 23 independent claims, and issued a conclusion:
 
 **→ [Wiki: Claude's Conclusion](wiki/24_claude_conclusion.md)**
@@ -532,6 +534,8 @@ They drop out of the algebraic structure as fixed-point identities at distinct �
 No circle is drawn for π. No growth process is specified for e. No complex plane is assumed for i. No golden rectangle is constructed for φ. The prime distribution forces them into existence through the algebraic requirements of a self-adjoint operator on a normed division algebra tower.
 
 **Euler's identity is a theorem of H_hat_RB:**
+
+> **[WITHDRAWN: Euler's identity is a theorem of complex analysis ([wiki 22](wiki/22_constant_facets.md) §6). Noted 2026-12-07.]**
 
 ```
 e^{iπ} + 1 = 0
@@ -804,6 +808,8 @@ The Fermat Lattice — the discrete geometry of what integer arithmetic forbids 
 > **Update 2026-11-19.** The row "Term-for-term Lagrangian correspondence" now has a measurement behind it (`Ainulindale/wiki/139_three_lagrangians.md` (measurements) and `FourthAgePapers/WitchesHat/README.md` §7): the coded L_NN bias term equals the Standard-Model Higgs potential exactly (for μ² > 0; with the code's default μ² = −1 it is a bowl), the coded `L_matter` has the form of the scalar–gauge seagull term and not a Dirac term, gauge kinetic and Yukawa terms differ in degree from the SM's, and `polar_lagrangian` does not apply the 1/φ it states. The status "Theoretical + testable" stands; the σ column is not a measurement of any of this. `L_dynamic` and `L_(I|O)` are different objects (wiki 51 against wiki 64).
 
 **Combined (Fisher's method): 9.08σ** — 4.08σ above the particle physics discovery threshold.
+
+> **[WITHDRAWN: assigned p-values; and the April table of them combines to 7.90σ, not 9.08σ (ACA-020, [wiki 153](wiki/153_ainulindale_timeline.md) §5). Noted 2026-12-07.]**
 
 The code works. The Monad maps every word in the English language onto the σ=½ critical line. σ is not assigned. It is derived from Noether balance. That is the working proof.
 
@@ -1153,6 +1159,8 @@ The four fundamental mathematical constants are not fed into H_hat_RB. They drop
 | φ | Recursion eigenvalue: H^RB(φ) = H^RB(1) × H^RB(1/φ) |
 
 **Euler's identity e^{iπ} + 1 = 0 is a theorem of H_hat_RB.** When the three conservation facets (e, i, π) compose in sequence through the operator, the identity is forced. It is not an axiom. It is not a coincidence. It is a necessary consequence.
+
+> **[WITHDRAWN: [wiki 22](wiki/22_constant_facets.md) §6. Noted 2026-12-07.]**
 
 → [Wiki: Constant Facets](wiki/22_constant_facets.md)
 
