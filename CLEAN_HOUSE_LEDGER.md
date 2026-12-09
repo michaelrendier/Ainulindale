@@ -22,4 +22,4 @@ One line per claim. Outcomes: HOLDS · HOLDS-WITH-CHANGE · FAILS (withdrawn, te
 | `Gemini/Gemini_Summary_of_Mathematical_Work_2026-12-07.md` | 19 points | mixed | wiki 153 §2 |
 | simulator screenshots | readouts | UNRUNNABLE | widget source not kept |
 | README | 13.05σ, 9.08σ, Euler-identity theorem | FAILS | labelled WITHDRAWN; wikis 22, 24 |
-| `SemanticWordEngine/semantic_engine.py` (repeated by Gemini) | cross-language convergence; σ "derived" | FAILS | wiki 153 G-9; that repository's pass still to do |
+| `SemanticWordEngine/semantic_engine.py` (repeated by Gemini) | cross-language convergence; σ "derived" | FAILS | wiki 153 G-9; README labelled RETRACTED 2026-12-09; the copies in UniversalSynth and VAPMIP are not edited |
