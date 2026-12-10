@@ -50,6 +50,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [151_the_equation_network_and_the_reach_ledger.md](151_the_equation_network_and_the_reach_ledger.md) | **2026-12-02** — The equation network and the reach ledger: the 503 Archimedes rows against a registered grammar (28 reached, 5.6 %, none needing ℘, primes or Γ); the network is sparse (0.63 %) and one-directional, not aligned with the octonion addresses; Γ as the ADD↔SCALE interface |
 | [152_the_phase_operator_engine.md](152_the_phase_operator_engine.md) | **2026-12-02** — The Phase Operator engine (ValaQuenta `phase_operator`): one object, two depictions (offset and gate); orthogonal in the composition algebras, an exact defect law in the sedenions; the n-ball volume as an offset; the scalar phase scaling function t ln λ; the critical-line offset |
 | [153_ainulindale_timeline.md](153_ainulindale_timeline.md) | **2026-12-07** — The Ainulindalë timeline; Gemini's summary of the work checked point by point (supported / updated / error / disagreement); the two broken visualizations |
+| [154_the_uns_arena.md](154_the_uns_arena.md) | **2026-12-10** — The UNS arena: the radial complex spherical coordinate system (a depth and two angles, the n-dimensional form), flat curves placed on its equator, the base and unit as conventions, the rotatable viewer; what it does not claim. Code `ValaQuenta/engines/foundations/uns/` |
 
 ## Provenance & Citations
 
