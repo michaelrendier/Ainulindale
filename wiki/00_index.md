@@ -52,6 +52,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [153_ainulindale_timeline.md](153_ainulindale_timeline.md) | **2026-12-07** — The Ainulindalë timeline; Gemini's summary of the work checked point by point (supported / updated / error / disagreement); the two broken visualizations |
 | [154_the_uns_arena.md](154_the_uns_arena.md) | **2026-12-10** — The UNS arena: the radial complex spherical coordinate system (a depth and two angles, the n-dimensional form), flat curves placed on its equator, the base and unit as conventions, the rotatable viewer; what it does not claim. Code `ValaQuenta/engines/foundations/uns/` |
 | [155_falsifiability_sweep_valaquenta_and_udeo.md](155_falsifiability_sweep_valaquenta_and_udeo.md) | **2026-12-15** — Falsifiability sweep of every ValaQuenta engine (56 rated A-D with evidence, depth and tests) and of the UDEO files in TuringStack; register entries ACA-021 to ACA-027 (the Fermat-Monster "N-shape theorem", tier9 cancer claims, tier7, tier6 couplings, singularity_null, UDEO, spherical); tests and checks run; what was not done |
+| [156_vapmip_pass_and_the_monad_status.md](156_vapmip_pass_and_the_monad_status.md) | **2026-12-15** — The VAPMIP pass: the Monad measured (the 19-number vector resolves 1,276 classes; genre 0.39 against 0.17 chance and 0.44 for a plain semantic-field count; sense choice 0.55 against 0.68 for the first sense; replies depend on the prompt's words, ignore order), ratings of its components, findings, where the machinery lands |
 
 ## Provenance & Citations
 
