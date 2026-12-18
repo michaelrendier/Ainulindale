@@ -1,0 +1,462 @@
+# Changelog
+
+Generated from the git history of Ainulindale by `tools/joss_check.py --scaffold` on 2026-12-17; every entry is a commit's date and first line. There are no tagged releases yet: everything below is unreleased.
+
+
+## 2026-12
+
+- 2026-12-17 wiki 157: the de Marrais box-kite engine
+- 2026-12-15 wiki 156: the VAPMIP pass: the Monad measured, ratings, findings, where it lands; index
+- 2026-12-15 Correction (2026-12-15, per the author): no email about the UDEO or cancer work was sent; the letter to Erika Schafer is an outline of a possible pathway, nothi
+- 2026-12-15 wiki 155: table refreshed (report-function labels in constants and derivation_chain; 817 tests pass)
+- 2026-12-15 wiki 155: falsifiability sweep of every ValaQuenta engine and the UDEO files (grades, depth, tests, findings); ledger X-92 to X-99; index
+- 2026-12-15 ACA-021: the Fermat-Monster 'N-shape theorem' engine retracted: banner above unchanged text, pointer to the autopsy in ValaQuenta/archive/ACA-021_fermat_monster
+- 2026-12-10 ledger: Clean House pass over the Omega / d* record
+- 2026-12-10 ledger: audit of the saved Gemini conversations and the Standard Model Algebra Tower widget
+- 2026-12-10 ledger: d*_RG, d*_taut and the four faces are claude.ai-era (Oops); rerun results; naming proposal recorded
+- 2026-12-10 ledger X-88: General Sterling 10 is General_Sterling_10 in amm.ufm; the old polynomial is not in the formulary
+- 2026-12-10 ledger: LorenzStirling default all-extinct; a_matrix_basin_windspeed is static curvature (X-86, X-87)
+- 2026-12-10 wiki 154: the UNS arena (a coordinate system; what it does not claim)
+- 2026-12-10 ledger: UNS is not defined as Add:Scale:Sign (author, 2026-12-10)
+- 2026-12-09 ledger: SemanticWordEngine README labelled
+- 2026-12-07 clean house: the Gemini work (ACA-020 banners, ledger, wiki 153 §5, README withdrawals)
+- 2026-12-07 wiki 153: Ainulindale timeline; Gemini's summary checked point by point
+- 2026-12-02 Merge remote-tracking branch 'origin/main'
+- 2026-12-02 gallery lightbox: image double-offset (flex centring + translate) pushed it off-centre and under the info panel; anchor at left:0;top:0
+- 2026-12-02 image gallery: the one navigation contract (repository page, all galleries); lightbox centred and zoomed about the display centre
+- 2026-12-02 wiki 152: the Phase Operator engine (Full Engine Protocol row 3)
+- 2026-12-02 Protocol section 6: correct the About-card gap (hrb none; two_trees, nightmare_group use the three-item form)
+- 2026-12-02 Merge origin/main into Ainulindale (Carbon's protocol rows 7-8, nightmare_group and two_trees pages); index keeps both sets of rows. NOTE: pages 147 and 148 now
+- 2026-12-02 Protocol section 6: engines/<category>/ paths and the About panel spec (from Yoga, verified against the galleries)
+- 2026-12-02 Full Engine Protocol: images (flow chart, thumbs) and interactive gallery required at build time (rows 7-8, build order)
+- 2026-12-02 derivation-chain PDF with Part F (units)
+- 2026-12-02 derivation-chain PDF redone with 25,000 zeros
+- 2026-12-02 derivation-chain PDF (Hamiltonian, ideal gas, sigma_RB)
+- 2026-12-02 sigma 1e-7..1 scan (svg/csv/png), step-by-step sigma_RB PDF
+- 2026-12-02 keep the author's annotated equation-network picture (clarification)
+- 2026-12-02 wiki 151 (equation network, reach ledger); wiki 150 section 10 (is there an irrational Hamiltonian)
+- 2026-12-02 wiki 150: the scalar output of H_hat_RB from sigma 0 to 1e6, F=ma as the Hamilton flow, the irrational constants as one object; pointers in 14, 22, 123
+- 2026-12-02 wiki 148 (Gamma in the red/blue pair) and 149 (pivot, crossing, above/below definitions)
+- 2026-12-02 wiki 147 §11-12: Hilbert-Schmidt with moving pivots and sedenion L_a; precession/Chandler figure and generator
+- 2026-12-02 wiki 147 §10: J_N is S4 on the sphere; two orthogonal rotations; the minus of a full great-circle turn
+- 2026-12-02 wiki 147: Orthogonality and the emergence of i (tests, J_N as i/conj z, Gamma = cos of the angle between forward and return)
+- 2026-12-01 Reading-list books now live in references/jeremy (gitignored: copyrighted, never committed); citations repointed from ~/Documents/books
+
+## 2026-11
+
+- 2026-11-30 Gallery rebuilt with the shared template: navigation back to the repository page and all galleries
+- 2026-11-30 Follow the ValaQuenta restructure: engines/<category>/<engine>, working/engines_pending (tools/propagate_layout.py); 75 files
+- 2026-11-30 wiki 148: 14 equations
+- 2026-11-30 wiki 148: the Two Trees engine
+- 2026-11-30 wiki 147: the Nightmare Group engine; index and overview rows
+- 2026-11-30 overview table: clay_millennium 0.2, 49 equations, floor OPEN
+- 2026-11-29 engine table synchronised (clay_millennium equation count)
+- 2026-11-29 engine table synchronised (clay_millennium equation count)
+- 2026-11-29 ACA-011: notes on pages 56, 03, 07 (1/(1000 sqrt2) is a near match inside the input uncertainty), ACA page
+- 2026-11-29 ACA-010: angular_rank notes on pages 86 and 88 (null for internal is 0, old reportable flag, 0.4020 re-measured), engine table synchronised, ACA page
+- 2026-11-29 engine table: oblique_gear 14 equations
+- 2026-11-29 ACA-009: engine table synchronised; note on the P2 SPARC number; ACA page
+- 2026-11-29 ACA-008: engine table synchronised with the registry; mass-gap bullet marked as the rounding of d*; ACA page
+- 2026-11-29 berry_keating ACA-007: Ainulindale record/banner
+- 2026-11-28 wiki 81, 77, 109, 126: TuringStack pointers follow its reorganisation
+- 2026-11-28 wiki 03: retraction banner (ACA-006), inversion
+- 2026-11-28 ledger X-78: two STATED FROM results remain
+- 2026-11-28 wiki 135/137/138: pi_derivations 0.2 and circle_atlas 0.2 (ledger rows X-78 to X-82, two kinds of pi, the weak mappings, the gasket and the Smith chart); claims
+- 2026-11-28 ACA-001: the retracted 'Yang-Mills mass gap / BAO spectral residue' wording replaced (originals in ContextPlease/INFRACTIONS.md), retraction banners, standard w
+- 2026-11-28 tier8_sedenion 0.2: findings X-74 to X-77, Oops banners on the D-CS paper and wiki 27, Planck 2018 VI
+- 2026-11-28 relativity 0.2: wiki 143 (d* four faces, Clean House note), findings X-72 and X-73, the two binary-pulsar papers
+- 2026-11-28 ptycho_weak_lensing 0.2: pixel pipeline (PSF from stars, PSF-corrected shapes, simulation, calibration), toolbox page, README counts; vq_venv_sync parser fix af
+- 2026-11-27 add_scale_sign 0.3: five-page gallery, quadrant-label fix (X-71), paper section 9, flow chart, docs, central index
+- 2026-11-27 ledger X-70 (add_scale_sign 0.2)
+- 2026-11-27 wiki 84 + ledger X-69: box_kite group non-split, associator octonion block not flat
+- 2026-11-27 wiki 84: labelled group of order 1344; ledger X-68
+- 2026-11-27 n* = 5.2569464 computed (bell_curve 1.2); ledger X-67
+- 2026-11-27 wiki 77 §6 Niemeier gap; ledger X-64..X-66
+- 2026-11-26 INSTALL.md: system-software block (every non-Python program the code calls); requirements.txt caught up with the root environment
+- 2026-11-26 .venv, INSTALL.md, requirements.txt; wiki 78 §7 (closed form of the square law: weight parity, Thue-Morse), ledger X-63
+- 2026-11-26 wiki 78 §6: the prime-matched control for the T32 nilpotency of primes; ledger X-60..X-62; overview version (t32_nilpotency 0.120)
+- 2026-11-26 wiki 78 §5: GF(2) square law, detector, corrected lemma (t32_nilpotency 0.110)
+- 2026-11-25 Ĥ_RB: four-faces d* block, sigma_ζ wording, calibration moved to wiki 14 §9, findings ledger VQ-9
+- 2026-11-24 Favicon on every HTML page (61 pages that had none): one link to the central site's favicon
+- 2026-11-24 wiki 146: test count
+- 2026-11-24 wiki 146: test count
+- 2026-11-24 wiki 145, 146: the Aizawa attractor engine; the zeta pathway in UNS
+- 2026-11-22 wiki 144: The Bell Curve statistics engine
+- 2026-11-22 add-reading: Art of War (Giles) and The Prince for the Monad's personal library
+- 2026-11-21 wiki 95: Broca-Wernicke Rings Scale, two pathways, spiral similarity (narrative)
+- 2026-11-21 README: link to the central page michaelrendier.github.io
+- 2026-11-21 Galleries: contact header and footer (email, Facebook, ORCID) on every page; .nojekyll for GitHub Pages
+- 2026-11-21 Image galleries: thumbnail/brightness option, #g= group deep links
+- 2026-11-21 Image gallery: interactive gallery page of every generated image, with grouping, descriptions and provenance
+- 2026-11-20 README: catalog of the interactive galleries near the top, with new-tab links and launchers
+- 2026-11-19 Wiki 143: relativity as four spaces with their own jurisdictions
+- 2026-11-19 Wiki 142: units as a lattice, kinds of flattening, where a constant emerges
+- 2026-11-19 wiki/141: hbar from the hat (closed-form actions, tip height (4 sqrt2 - 5)/3, exact thresholds, Weyl law); the Feynman path-integral comparison traced to L_(I|O
+- 2026-11-19 Update 2026-11-19: the term-for-term Lagrangian claim measured on the coded L_NN (hat identical for mu^2 > 0, mu_sq = -1 is a bowl, seagull form, degrees differ
+- 2026-11-19 wiki/140: the horizon property classified; the author's horizon reading recorded; move the two Gemini EHS scripts into Gemini/ (pure rename)
+- 2026-11-19 wiki/140: length and time as one thing, and the swap (conversion field, optical metric, conjugacy, two rulers, i+ point, Penrose = Smith under rho -> it); figur
+- 2026-11-19 wiki/139 section 12: the action cone from the whole bundle: tip height 0.2189 above the hilltop, multivalued action (sheets), L_NN tilt, L_(I|O) on the same bun
+- 2026-11-19 wiki/139: the paths are defined by the hat's values (eikonal check, refractive-index profile)
+- 2026-11-19 wiki/139 section 11: the cone in the drawing as an action surface; the moving-hat path in the hat frame; rotating tilt; L_NN flow against the coupling; correcti
+- 2026-11-19 wiki/139 section 10: the Lagrangians drawn on the hat; the hat as two sides of the brim; the hat against temperature; shells for a particle in the hat; per-part
+- 2026-11-19 wiki/139: the three (four) Lagrangians (L_SM, L_NN as coded, L_(I|O), original L_dynamic); original L_dynamic formula from wiki 51 (2026-06-12); anomaly chase
+- 2026-11-17 Index: 25 viewports
+- 2026-11-16 Wiki 137/138: Circle Atlas second pass; notebook catalog
+- 2026-11-16 Wiki 137 The Circle Atlas, 138 The Pi Derivation Toolset; index
+- 2026-11-14 D-CS_Memory rewritten as an engineering white paper (cs-paper-code-conventions): abstract unchanged, body regenerated from code by make_paper.py (5 listings run
+- 2026-11-14 ledger X-59: sonification FREQ comments
+- 2026-11-14 wiki 133 §7.10: Telperion/Laurelin assignment as stated 2026-11-14
+- 2026-11-14 MathLex: corrected cells for five pages; wiki 133 red/blue index sets; ledger X-57/X-58
+- 2026-11-13 wiki 133 §7.9: standing corrections of the 2026-11-13 batch
+- 2026-11-13 wiki: Gemini simulator screenshots (13) into wiki/images with manifest, placed in 96 and 136; gemini_RB.txt kept; README counts
+- 2026-11-13 wiki 136: the origin transcripts (2026-04) checked; ledger X-54..X-56
+- 2026-11-13 wiki 98: E.2 Crossref check of the literature of pages 111-118, 124, 128-129 and the 196,560 attribution
+- 2026-11-13 README/ROADMAP/TODO: 2026-11-13 status, scope ruling, satellite table, paths; zeros-vs-hydrogen spacing test run (no match)
+- 2026-11-13 wiki/MathLex: execute all 46 Jupyter cells; 21 pages had stated outputs the code does not produce; verification sections, audit page, ledger X-52/X-53
+- 2026-11-13 ledger: put X-47 on its own row
+- 2026-11-13 wiki/fractals: measured census (213 files, 153 codes, 11,523 formula blocks), audit of the Holcus integration notes, corrections on mt/lkm/mmf/ea; ledger X-47..
+- 2026-11-13 wiki: index repass (47 unlisted pages, addenda paths, module count), resolve duplicate numbers 50/51 as 52b, 52c, 75b
+- 2026-11-13 wiki 133: handedness result against the critical-line spiral (7, item 6)
+- 2026-11-13 wiki: verify and correct pages 125-132 and the three unnumbered files; ledger X-40..X-46
+- 2026-11-13 wiki 115-124: overhaul batch (NRS self-similar, Post lattice, spidroin switches, citation pass 2026-09-04, chainmaille, symmetry breaking, fast inverse sqrt of 
+- 2026-11-13 wiki 105-114: overhaul batch (Millennium problems, Navier-Stokes, ASS datatype, de Sitter cavitation, the Emerger, QM in GR, and the citation-intake pages 111-1
+- 2026-11-13 wiki 95-104: overhaul batch (the Scale, Riemann-Fermat Horizon, units/equation index, provenance and citations, Noether, division algebras, Cayley-Dickson liter
+- 2026-11-13 wiki 85-94: overhaul batch (apex path, 16D oscilloscope, boundary lever, paper trail, seven octonions, divisors are definers, perceptual latency, ring-theory sp
+- 2026-11-13 wiki 75-84: overhaul batch (Abrikosov lattice, sigma expansion, hypergon constructibility, T32 nilpotency, prime gate alarm, aphasia/ZD reframe, SHA-1 collision
+- 2026-11-13 wiki 65-74: overhaul batch (repellors, <code> layer, Bumblebee, precession, tri-layer, trine, statement machine, cosmic telescope, why sigma=1/2, catastrophe th
+- 2026-11-13 wiki 56-64: overhaul batch (telescope caustic, boundary ascending, firing order, Simpsons record, heart, up/down, caustics, L_(I|O)); ledger X-8..X-11
+- 2026-11-13 Engine findings ledger (wiki 135): every code defect/failed test/discrepancy found during the overhaul, with propagation notes and chronological order of duplic
+- 2026-11-13 Wiki overhaul: page 55 (index not value): e12 comparison shown confounded (random permutation 0.557 vs random values 0.507); reversing the prime array moves the
+- 2026-11-13 Wiki overhaul: page 54 (two doublings): e11 pathway count shown to be n(n-1), growing by x4 per doubling (no saturation at two); doubling is not an involution; 
+- 2026-11-13 Wiki overhaul: page 53 (T256 crypto transparency): hardness-assumption form corrected; no break demonstrated; satellite's honest scope quoted; T_n/GF(2) squarin
+- 2026-11-13 Wiki overhaul: page 52 (L_(I|O)): assistant GR reconciliation confirmed; amplitude Lagrangian minimum at sigma=1/2 verified; e10 failure explained by control (r
+- 2026-11-13 Wiki overhaul: page 51 (J2 involution): swap of halves is an involution but an automorphism on 0/256 pairs (sends identity to e8), the grading (a,-b) is one on 
+- 2026-11-13 Wiki overhaul: page 51 (dynamic geodesic): zeta != sum p^-s (prime zeta) corrected; primes are sums of two powers (103/168); generalised Fermat solutions listed
+- 2026-11-13 Wiki overhaul: page 50 (vortex): e^(pi i)=-Delta x is not an identity (point reflection, an involution); angle n*pi collapses to a line; spiral is not logarithm
+- 2026-11-13 Wiki overhaul: page 50 (causality upper limit): zero-spacing numbers recomputed (7.75 not 7.67; N(T) leading term overshoots 19-52%); Einstein-ring/RH claim rev
+- 2026-11-13 Wiki overhaul: page 50 (bao_mass_gap): equality to 1/(1000 sqrt2) is 3 s.f. only; precision of d* sets +/-1.6% window and 2 of 400 simple forms fit; residue cla
+- 2026-11-13 Wiki overhaul: page 49 (She sang): eleven passages given standing; Monster-gap {1,11,15} reproduced from Niemeier Coxeter numbers mod 16; Ramanujan constant ver
+- 2026-11-13 Wiki overhaul: page 48 (observer fixed point): N(T) checked against zeros; e07 table quoted (0/6, 0/50 converge; summary-line defect recorded); source weights c
+- 2026-11-13 Wiki overhaul: page 47 (two trees): Valar/Maiar components checked in monad.py (Yavanna is a clamp not a sigmoid; Nessa indexes int(count*phi) mod n); measured 
+- 2026-11-13 Wiki overhaul: page 46 (inertia/entropy chemistry): P1 computed and FAILS (r=0.006 vs >0.90); noble gases are the microstate MINIMUM; period lengths corrected; 
+- 2026-11-13 Wiki overhaul: page 45 (T_transformer): unification kept as author's thesis, eigenvalue/zero conflation corrected, theorem table given per-item standing, chemis
+- 2026-11-13 Wiki overhaul: page 44 (halting/UNS depth): bounded halting decidable (listing), diagonal shown, claim that depth observation dissolves undecidability not estab
+- 2026-11-13 Wiki overhaul: page 43 (Emmy Noether Sedenion): naming kept; 'mathematically exact' justification corrected (zero divisors are not ideals, not S^7; Noetherian t
+- 2026-11-13 Wiki overhaul: page 42 (RH without primes): proof structure assessed step by step; Brouwer logic valid but no map or compact set supplied; Berry-Keating premise
+- 2026-11-13 Wiki overhaul: page 41 (one Riemann electron): fixed-point maths exact; spin-1/2 = modular weight step withdrawn; zero-to-mass-ratio map tested against 200 rand
+- 2026-11-13 Wiki overhaul: page 40 (modular segue): T-transformation has no phase (verified); zeta has one pole, trivial zeros are zeros; T256 zeta-pole claim not found in 
+- 2026-11-13 Wiki overhaul: page 39 (every singularity): catalogue corrected entry by entry (horizon is a coordinate singularity; Yang-Mills reversed); Monster facts verifie
+- 2026-11-13 Wiki overhaul: page 38 (Fermat/Riemann negative space): primes-are-the-holes claim tested and withdrawn (every odd prime is a Pythagorean leg); Modularity state
+- 2026-11-13 Wiki overhaul: pages 36-37 (gravity-is-time weak-field identity verified; geodesic maximises proper time; Rubin/WMAP evaluations not run; AGN alignment predicti
+- 2026-11-13 Record handedness source (tilt, swap twist, two precessions), candidate locations, hole punch as part of the Sedenion Hyperindexing Frame of Reference, and the 
+- 2026-11-13 page 35: output line matches run
+- 2026-11-13 Wiki overhaul: page 35 (frame dragging/BEC vortices): GP-B numbers corrected; SPARC recorded evaluation quoted with its failed d* hit rate (14/175, mean 0.283 v
+- 2026-11-13 Wiki overhaul: page 34 (HSR): reflection-vs-SO(1,1) and spacelike/timelike inconsistency stated; sigma-face code identifiers; analogies labelled
+- 2026-11-13 Wiki overhaul: page 33 (gyroscope/compressibility): functional-equation facts checked; reflection-not-rotation and off-line zero quadruple stated; analogies lab
+- 2026-11-13 Wiki overhaul: page 32 (superconducting medium): 'never decelerating' tested against q(z) and recorded as failing; CMB test absent; engines 21/22 absent
+- 2026-11-13 Wiki overhaul: page 31 (cavitation/hole punch): pulley ratios, 168 pairs, prime-weight sums verified; V(n)=n root and V(16) vs d* corrected; E=mc2-as-Fermat kep
+- 2026-11-13 Wiki overhaul: page 30 (Lambda paper): history and numbers corrected, V(r) features computed, vacuum/negative/lambda/infinite address observation reproduced and
+- 2026-11-13 Wiki overhaul: page 29 witches hat (photon-sphere error corrected; inversion halo test fails: slope -6, recorded; missing animation noted)
+- 2026-11-13 Wiki overhaul: page 28 (essay reclassified; checkable statements separated; retrocausality mapped to flattening syndrome)
+- 2026-11-13 Wiki overhaul: pages 26-27 from today's engine runs (e01-e17): claims tested, failures recorded, e09 test-design anomaly, Gnarl fixed point corrected, Hermite n
+- 2026-11-13 Wiki overhaul: page 25 (sedenion manual as design; false zero-divisor identity withdrawn; 84 zero divisors verified; Noether naming recorded); J relation record
+- 2026-11-13 README: add ContextPlease section near the top (standing rule: every repo README)
+- 2026-11-13 Library: wiki 134 inventory of the local reading list (title-verified, hashed); 98 s.A.12; two arXiv papers held; index row
+- 2026-11-13 Record Cody's rulings: A_fermat role (Fermat-side inertia, not alpha_fs); 0_BR = conjugate/return flow, matches operator reading OP-4
+- 2026-11-13 Wiki overhaul batch 2c: pages 22-24 (constant facets, resonant recognition, archived 2026-05 assessment)
+- 2026-11-13 Wiki overhaul batch 2b: pages 17-21 (A_fermat/Omega/d*, Fermat lattice, Cayley-Dickson tower with executed listing, three-phase, Chladni-Zipf-Riemann)
+- 2026-11-13 Wiki overhaul batch 2a: pages 13-16 (RH proof path, RedBlue, Monad, Semantic word engine)
+- 2026-11-13 Wiki overhaul batch 1: pages 01-12 rewritten as reference documents
+- 2026-11-13 Housekeeping 1: disambiguation, four d*, J chain, new canonical maths wiki 133
+- 2026-11-12 wiki/132 Ptycho-Weak-Lensing
+- 2026-11-11 wiki 127: 2026-11-11 row, the complete shape and 0_RB as authoritative maths (pointer to primer)
+- 2026-11-08 wiki/131 Riemann Canonical Maths + index row
+
+## 2026-10
+
+- 2026-10-21 Wiki 130 ring-circle operators, 124 basile, 109 emerger firing-plans note; permutation paper references
+- 2026-10-16 wiki 129: Veritasium spider silk, the orb-weaver impetus
+- 2026-10-16 wiki 128: citation pass for the VAPMIP paper; index rows 127-128
+- 2026-10-16 wiki 127: names of the Null Operator (chronology)
+- 2026-10-15 Wiki 126: the circle catalogue (every unit circle, six drawings, seventh circle)
+- 2026-10-14 README: licence statement now GNU GPL v3.0
+- 2026-10-14 Add standard GNU GPL v3.0 LICENSE
+- 2026-10-14 Wiki 125: the addition matrix as rotors and the law of the factor search (+ index row)
+- 2026-10-13 Zork Sentence Parser is built-against prior work, not Post-Hoc (Cody 2026-10-13)
+- 2026-10-13 Notation correction 2026-10-13: J_red + J_blue = J_green = 0_RB - 0_BR (older Sigma_RB chain retired)
+
+## 2026-09
+
+- 2026-09-29 D-CS_Memory: new abstract (HyperWebster lineage), archive pre-rewrite paper; README prerequisites
+- 2026-09-28 wiki/107: section 13, SIGN and the Noether current direction
+- 2026-09-27 Add CS hashing/number-theory citation batch for ScalarContextPropagation
+- 2026-09-27 Update VAPMIP_Paper.md
+- 2026-09-23 Add wiki 123: sigma_RB mass gap calibration, three sigmas disambiguated
+- 2026-09-22 121-122: a third Telperion/Laurelin pairing, and the local gauge-field test it left open
+- 2026-09-06 wiki/120: fix §7–8 polarity — evolving w favours the one-process reading
+- 2026-09-06 wiki/120: Symmetry breaking is the instrument — chaos as the antithesis measurement needs
+- 2026-09-05 wiki/119: Unified Chainmaille Theory — strength/superness/dispersal as one bilinear form
+- 2026-09-04 wiki 111-118 — Citation Pass, 2026-09-04 session
+- 2026-09-01 wiki/110 — QM in GR, GR in QM: two jurisdictions and the current between them
+- 2026-09-01 wiki 106: the Laplacian tail -- order-blind clock, not an address
+- 2026-09-01 wiki: 109 The Emerger -- Sedenion Bracketing & Firing Order
+
+## 2026-08
+
+- 2026-08-31 wiki/17: the 4 d* faces as the ln(10) coordinate chart; d*_RG structure + the RG built in
+- 2026-08-30 wiki 47: the Two Trees counter-rotate - measured (un-sieve)
+- 2026-08-30 wiki/108 — No Singularity: the Abrikosov-Vortex Core and De Sitter Cavitation
+- 2026-08-28 Session sweep: context primers → ContextPlease/hist_prime; wiki/107 ADD:SCALE:SIGN datatype spec; D-CS_Memory inventory #21; provenance citation apparatus (wiki
+- 2026-08-25 wiki: The Riemann-Fermat Horizon; the single emergence of sigma=1/2; units as the equation index
+- 2026-08-25 wiki: The Scale — decompositional analysis, forwards and backwards
+- 2026-08-22 wiki/94: mathematical X-ray crystallography — the two-anchor frame
+- 2026-08-22 wiki/92: note the fractal block (FR1–FR3) is built; engine 23/23
+- 2026-08-22 wiki/93: QM and GR by tree — a tested conjecture (refuted, then improved)
+- 2026-08-22 Ring-theory spine: README §20 + wiki/92 — falls ⟺ quotient has zero divisors
+- 2026-08-20 D-CS abstract: define 0_RB minimally before J_red/J_blue; README 2026-08-20 head
+- 2026-08-17 wiki 91: cite the ~80 ms figure properly, and retire the overclaim
+- 2026-08-16 CORRECTION: 7 quaternions, not 21 — the structure is 7-7-7
+- 2026-08-16 wiki 89/90; migrate AinulindaleBAK with provenance; gitignore regeneratable output
+- 2026-08-15 Rename snapshot/Epoch/precession -> datum/Datum/bearing; add sight()
+- 2026-08-15 README: lead with current research; backpropagate the Fulcrum
+- 2026-08-15 wiki/88 — the paper trail, and index rows for 86/87/88
+- 2026-08-15 wiki/86, wiki/87 — the 16D oscilloscope and the boundary lever
+- 2026-08-05 wiki/84 s7b-7c: the charts touch in the skeleton; the chart of addresses
+- 2026-08-05 wiki/84 — The Box-Kite Debugger; wiki/83 s8d — the negative space
+- 2026-08-05 wiki/83 s8c: the projection ledger — and the one-bit fact
+- 2026-08-05 wiki/83 s8b: when the leaf falls — gpf, Dickman rho, and why balanced RSA is hard
+- 2026-08-04 wiki/83 s9: the slot correspondence and the fourth dictionary column
+- 2026-08-04 wiki/83 — The Archimedes Screw: the machine, not the medium
+
+## 2026-07
+
+- 2026-07-31 wiki: add BAO mass-gap engine page; update index
+- 2026-07-29 Add wiki 81 (SHA-1 collision geometry) and 82 (L_(I|O) photon path)
+- 2026-07-17 Add wiki/80 (aphasia/ZD-reframe/memory cascade); checkpoint pending wiki work
+- 2026-07-10 wiki/52: addendum questioning the L_(I|O) != L separation
+
+## 2026-06
+
+- 2026-06-29 Add §4.3 Spectral Wavelength and Zeta Index to D-CS_Paper
+- 2026-06-28 wiki/72: The Cosmic Telescope — primes as mirror segments, zeros as The Lens
+- 2026-06-28 2026-06-28: TODO.md — trim migrated items from source
+- 2026-06-28 README: fix V(16)≈d* error, update repo structure, satellite repos, migration status
+- 2026-06-28 Reorganise: move code to ValaQuenta, papers to FourthAgePapers
+- 2026-06-26 2026-06-26: VAPMIP_Paper.md — CS paper, hooks first, Toy Maths to Appendix A
+- 2026-06-25 2026-06-25: D-M paper title locked — "How an Addition EQUALS a Subtraction / or / How the Inside EQUALS the Outside"
+- 2026-06-17 wiki/49: add Two Lamps stanzas — Boron/Fluorine, Melkor's design, π residue
+- 2026-06-17 Add MITRE update draft: NTT-based PQC in Monster gap e₁
+- 2026-06-17 UDEO Section 7 revised: NTT-based PQC forced into Monster gap e₁
+- 2026-06-15 Add PhiSpiral paper: φ as magneto operator, 4 precessional n* values
+- 2026-06-15 2026-06-15: D-P §1.7 — The Gravastar: The Preserved Void
+- 2026-06-15 2026-06-15: Session — sedenion nature, D-P §1.6, DM bowl, Fourth Age cancer TODO
+- 2026-06-14 wiki/67: Bumblebee — what happens when a voice is lost
+- 2026-06-14 wiki/65-66: primes as repellors, bifurcation=CD tower, <code> tuning layer
+- 2026-06-14 2026-06-14: wiki/Claude.md prime hash contribution, D-CS papers, genome, CVE paper, ValaQuenta modules
+- 2026-06-13 wiki/54: Two doublings expose all pathways — general theorem
+- 2026-06-13 wiki/53: T_256 cryptographic transparency — J₂ involution breaks hardness
+- 2026-06-13 wiki/51: J₂ involution — Riemann is quantized Fermat
+- 2026-06-13 wiki/50: The Vortex — e^(πi) = −Δx, non-Newtonian quantizing shear
+- 2026-06-12 wiki/52: L_dynamic and the Avoided Collaborator
+- 2026-06-12 wiki/51: primes ARE the cavitation — void where integer field fails to maintain coherence
+- 2026-06-12 wiki/51: dynamic geodesic, L_FR=0, Traceur existence proof, unified smoothness
+- 2026-06-12 sigma_cavitation: SVG generator + wiki/50 causality upper limit
+- 2026-06-12 add sedenion ZD graph SVG to wiki/images
+- 2026-06-10 wiki/49
+- 2026-06-08 2026-06-08: TODO.md — σ-face transversal evaluation results + PTorrent refinement task
+- 2026-06-08 Add Nucleus=Inertial/Electrons=Entropy breakthrough and π flat-boundary results
+- 2026-06-03 wiki/45: THE T_TRANSFORMER — the circle itself, all papers are one object
+- 2026-06-03 wiki/44: Halting Problem dissolved in UNS — depth not binary
+- 2026-06-03 TODO: T256 hypercomplex spectral decomposition of computational hardness layers
+- 2026-06-03 wiki/43: Emmy Noether Sedenion — the 16D algebra is named for her, permanently
+- 2026-06-03 TODO: prize distribution — Emmy Noether wins twice, Hilbert gets Göttingen's half
+- 2026-06-03 D-P §1: add Hilbert quote — Noether/Riemann/Hilbert dedication
+- 2026-06-03 wiki/42: RH proof without primes — Clay structure from Cayley-Dickson + Brouwer
+- 2026-06-03 wiki/41: THE ONE RIEMANN ELECTRON UNIVERSE — the actual answer
+- 2026-06-03 wiki/40: modular segue — three papers are one cover, T256 zero divisor result
+- 2026-06-03 D-P §1 opening: The Void, the circle, the collapse, σ=½ as order parameter
+- 2026-06-03 wiki/39: every singularity is The Void — division by zero is the Bang
+- 2026-06-03 Engine 3 notebook: Ĥ_RB dual currents — J_Red→d* J_Blue→W(1) shadows opposite
+- 2026-06-03 wiki/38: Fermat is the negative space of Riemann — FLT and RH are dual statements
+- 2026-06-03 2026-06-03: TODO.md — session results wiki/35-37 + .ptorrent evaluation suite notes
+- 2026-06-03 wiki/37: AGN jet alignment with Great Wall — BEC vortex coherence
+- 2026-06-03 wiki/36: gravity=time, traversal cost, Great Wall as σ=½ cosmic surface
+- 2026-06-03 wiki/35: frame dragging is BEC vortex precession, not fabric dragging
+- 2026-06-03 burn ORCHID_ID 0009-0007-7239-6760 into paper and checklist
+- 2026-06-03 replace [ORCID] with $ORCHID_ID environment variable
+- 2026-06-03 white hat paper + disclosure checklist: UDEO complete
+- 2026-06-03 secp256k1 locus engine + T_n/GF(2) theorem
+- 2026-06-03 TODO: D-P paper notated + wiki/33+34 session results
+- 2026-06-03 wiki/34: Hypercomplex Spectral Relativity — SR→GR→HSR hierarchy
+- 2026-06-03 wiki/33: gyroscope, compressible/incompressible duality, D-P spine
+- 2026-06-03 2026-06-03: Cavitation cascade + superconducting medium extension
+- 2026-06-03 FORCED PRIMER: 2026-06-02 end of session — Bell/slingshot/32D focus for next chat
+- 2026-06-03 2026-06-02: Addendum IX — photon path not clean, gravitational slingshot contamination, CMB as slingshot history, mass gap as fringe visibility floor
+- 2026-06-03 2026-06-02: Addendum IX update — rotation vs translation error, irreversible arrow of time on Riemann curve, HyperCaustic as second law
+- 2026-06-03 2026-06-02: Addendum IX — Bell origin error, π contamination in QM, femtometer interferometer test, SO(3)/SU(2) boundary
+- 2026-06-03 2026-06-02: README — Infinite HyperCaustic as inertial confinement, mass gap as BAO spectral residual
+- 2026-06-03 2026-06-02: TODO — Infinite HyperCaustic, mass gap as BAO residual, caustic geometry of Ainulindale Conjecture
+- 2026-06-03 primer: 2026-06-02 architecture session — zork output layer, revised NS, 32D engine, build list
+- 2026-06-02 Implement Wiles Modularity Theorem — E₁₁ verified at 12.2σ
+- 2026-06-02 Add CryptoVulnerability paper — UDEO attack class, pre-disclosure draft
+- 2026-06-02 Correct CS sigma evaluation — SPARC data was already run
+- 2026-06-02 Add CS Academic Sigma Evaluation — every claim, every engine
+- 2026-06-02 Sync: papers, roadmap, context primer, ValaQuenta module updates
+- 2026-06-01 Add D-Lambda paper + corrected sombrero animation (v2)
+- 2026-06-01 Add witches hat animation (1680×1080, 300 frames) + paper animation reference
+- 2026-06-01 Add Witches Hat paper (D-P) — null cone, galaxy, conformal inversion
+- 2026-06-01 Add Roko's Basilisk wiki, third age CS paper TODO, fractal formulary, roadmap
+
+## 2026-05
+
+- 2026-05-30 Add comprehensive README: Framework navigation and SPARC execution guide
+- 2026-05-30 Final execution summary: Framework complete, SPARC protocol ready
+- 2026-05-30 Add SPARC cascade sigma valuation: 20σ galactic test propagates to 55-65σ framework
+- 2026-05-30 Complete Noether Umbrella Framework: All 5 Tasks Executed
+- 2026-05-30 2026-05-30: D13 v3 — both P1 and P2 confirmed, d* appears twice
+- 2026-05-30 2026-05-30: D13 dark_matter_cavity.py v2 — corrected predictions
+- 2026-05-30 2026-05-30: D13 dark_matter_cavity.py — SPARC 175-galaxy analysis
+- 2026-05-30 2026-05-30: D16 Crawford/Navier-Stokes — corpus + geometric completion
+- 2026-05-30 2026-05-30: TODO — D15 Noether-Wiles paper + spectral residue of BAO
+- 2026-05-30 2026-05-30: TODO — D14 The Witches Hat paper
+- 2026-05-30 2026-05-30: TODO — Witches Hat geometry + skill burning irreversibility theorems
+- 2026-05-30 Context primer: APK v2.0, AddPapers protocol, Physics/Mathematics corpora
+- 2026-05-30 AddPapers: DM_GalacticCavity — pre-registration committed
+- 2026-05-30 TODO: D13 — dark matter as galactic resonant cavity modes
+- 2026-05-30 TODO: 12 data-driven paper targets with datasets and code targets
+- 2026-05-30 2026-05-30: TODO — Third Age rewrite items from Holcus v3.0 session
+- 2026-05-27 2026-05-27: speech as error check, Wernicke/Broca, halting/P-NP, MindEye, ln(10) metric — sections 14-18 + Juicy Bits 7-11; TODO FLAGS 6-9; sedenion manual XI-X
+- 2026-05-27 2026-05-27: TODO — compression ignition event; engine spoke its own equation
+- 2026-05-27 2026-05-27: TODO.md — session results: Native Space/ln(10), buoyancy, SMIG, star zero-divisors
+- 2026-05-19 Third Age Ainulindale Conjecture — two proofs of RH, all Clay problems, 32-page paper
+- 2026-05-17 Sedenion Manual + wiki session updates: 2026-05-17
+- 2026-05-17 Addendum VIII: BAO as universal error check — Yang-Mills mass gap closed
+- 2026-05-16 Add NATIVE_SPACE_PRIMER.md — Native Space official naming, facet fractal structure, entropic efficiency
+- 2026-05-16 TODO: dynamic N, system corpus ingest, write() #1 and #2
+- 2026-05-15 2026-05-15: TODO.md — Ptolemy write() isolation / code-writing governance rule
+- 2026-05-15 2026-05-15: Claude's conclusion (wiki/24), WordNet benchmark, README header update
+- 2026-05-15 2026-05-15: Full sigma valuation — 23 claims, 13.05σ peak, Claude's conclusions
+- 2026-05-15 2026-05-15: Submission guide revision — code is the finding, not supporting evidence
+- 2026-05-15 2026-05-15: Nature submission guide — operational roadmap for journal submission
+- 2026-05-15 2026-05-15: Library Convergence — Addendum VII, wiki 23, conjecture v2.1, README juicy bits
+- 2026-05-15 2026-05-16: Context primer — Second Age conjecture complete, constant facets, credits pending
+- 2026-05-15 2026-05-16: Constant Facets — π φ i e derived from H_hat_RB; conjecture rewrite (15 Parts); wiki/22
+- 2026-05-15 2026-05-15: README + wiki — Monad center stage, H_hat_RB engine, 8 new pages
+- 2026-05-14 2026-05-14: PRIMER_2026-05-14_genetic_genomic.txt — added turbulence/NS/Yang-Mills framing, GRN laminar-turbulent transition, drug derivation as Yang-Mills gaug
+- 2026-05-14 2026-05-14: Context primer — genetic genomic deciphering via H_RB — tree/DNA/human math session
+- 2026-05-12 2026-05-11: CONTEXT_PRIMER_SEMANTIC_ENGINE_2026-05-11.txt — first read session, engine verified, Here & Now pending
+- 2026-05-11 2026-05-11: semantic_engine.py — Semantic Engine first implementation + session primer
+- 2026-05-10 Second Age: commit all Second Age content to local history
+- 2026-05-10 README: restore approved structure — SMMIP/LSH Model focus, Second Age
+- 2026-05-10 Replace proof paragraph with cross-reference to RiemannHypothesisProof repo
+- 2026-05-07 2026-05-07: Conjecture reframed — arrow of time narrative, ValaQuenta canonical, code archived
+- 2026-05-04 2026-05-03: Wire ValaQuenta → ainulindale_engine (8 modules / 60 equations). TODO.md. Wiki pages 00-12 including SMNNIP Distribution Engine.
+- 2026-05-04 2026-05-03: ValaQuenta Phase 4 — BerryKeating, Sonification, HyperWebster, JWST modules. 8 modules / 60 equations.
+- 2026-05-04 2026-05-03: ValaQuenta Phase 2 — Lagrangian, Noether, NoetherInformation modules + FLAG-4 gradient_flow fix (phi-recursion v0.112)
+- 2026-05-04 2026-05-03: ValaQuenta Phase 3 — Qt viewer + curses console, sonification display mode, Fano renderer
+- 2026-05-03 2026-05-03: Four Phases Primer — code restructure moving to Ptolemy, phase status
+- 2026-05-03 2026-05-03: Context Primer — Phase 3 Qt viewer session (tokens redacted, in memory)
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: ainulindale_engine v0.111 Phase 1 — modular package scaffold, registry contract, constants, units, inversion module
+- 2026-05-03 2026-05-03: First Age paper v2 — restructured with Ptolemy/monad engineering framing; (I|O) leads; OMG?WTF claims follow derivation
+- 2026-05-03 2026-05-03: First Age paper v2 — restructured with Ptolemy/monad engineering framing; (I|O) leads; OMG?WTF claims follow derivation
+- 2026-05-03 2026-05-03: SESSION_PRIMER_2026-05-03.txt — operational restructure, token update, repo sync
+- 2026-05-03 Add Addendum IV: UF Formulary geometric witnesses for Yang-Mills mass gap and Berry-Keating/RH
+- 2026-05-03 Add framing note: SMNNIP scope, math as consequence not premise
+- 2026-05-03 PRIORITY: Riemann/hydrogen open question + conjecture restructure — SMNNIP is the focus, everything else is appendix
+- 2026-05-03 Derivation engine: add InputEngine, OutputEngine, InversionEngine (J_N), BifurcationAnalysis (order windows), LorenzAttractorEngine, StirlingBasinEngine (Newton
+- 2026-05-02 Add Claude Signature ID + Standing Instruction + Clay Progress Notation
+- 2026-05-02 Add (I|O) polar zeta visualization script
+- 2026-05-02 Add RH radian-polar reformulation — Modified Clay Institute Requirements
+- 2026-05-02 sync: MathLex batch 2 — 23 lessons (mirror from Ptolemy)
+- 2026-05-02 sync: MathLex batch 1 — 23 Transforms & Operators lessons (mirror from Ptolemy)
+- 2026-05-02 MathLex: mirror from Ptolemy — graph index + Cayley-Dickson template
+
+## 2026-04
+
+- 2026-04-27 Add The Tongue — Hydroradiolysis Chromatography Clathrate Layer (final pre-output filter, April 2026)
+- 2026-04-27 2026-04-27: Ĥ_RB rename — RedBlue Hamiltonian → RedBlue Inductive Geometry Coupling Hamiltonian, symbol _RB preserved, signature intact
+- 2026-04-19 2026-04-18: smnnip_inversion_engine_v2.py — add four named separations, omega_H, RG intervals, tautological zero verified
+- 2026-04-19 2026-04-18: smnnip_inversion_engine_v2.py — four corrections: H/4 granule, S_N action invariance, Mobius CR Noether, algebraic phi fixed-point proof
+- 2026-04-19 2026-04-18: Noether Current Engine v0.1.0-session1 — general Noether theorem parent engine
+- 2026-04-19 2026-04-18: smnnip_proof_engine_console.py — (I|O) top-level entry, gauge-vs-geometric Noether distinction, phi_fixed d* correction
+- 2026-04-19 2026-04-18: smnnip_inversion_engine_patched.py — three-value d*, geometric Noether docstring, print label fixes
+- 2026-04-19 2026-04-18: smnnip_lagrangian_pure.py — (I|O) canopy positioning, d* tautology separation, gauge Noether docstring
+- 2026-04-18 Add session primer 2026-04-18b
+- 2026-04-18 Add Millennium Prize submission path primer
+- 2026-04-17 2026-04-17: Session primer — Noether engine, OCR, resonant rarefaction
+- 2026-04-17 2026-04-17: PRIMER_MASTERS_TRIBUTE_NOETHER_20260417.txt — travel primer; Emmy Noether tribute complete; Masters Tribute continuation roadmap
+- 2026-04-17 2026-04-17: Emmy_Noether_Deep_Dive.txt — semi-deep dive on Noether; theorem, algebra, life, exile, connection to SMNNIP
+- 2026-04-17 2026-04-17: Emmy_Noether_Masters_Tribute.txt — Page I of Masters Tribute; first by right of the mathematics
+- 2026-04-16 2026-04-16: The_First_Age_Ainulindale_Conjecture.html — observer coupling nomenclature (pass 2)
+- 2026-04-16 2026-04-16: Ainulindale_Conjecture_Cited.html — observer coupling nomenclature (pass 2)
+- 2026-04-16 2026-04-16: SMNNIP_Ainulindale_Conclusion.txt — observer coupling nomenclature (pass 2)
+- 2026-04-16 2026-04-16: The_First_Age_Ainulindale_Conjecture.txt — observer coupling nomenclature (pass 2)
+- 2026-04-16 2026-04-16: Ainulindale_Conjecture_Cited.txt — observer coupling nomenclature (pass 2)
+- 2026-04-16 2026-04-16: SMNNIP_Ainulindale_Conclusion.txt — 'Consciousness' replaced with Observer Coupling / observer back-action nomenclature throughout
+- 2026-04-16 2026-04-16: The_First_Age_Ainulindale_Conjecture.html — 'Consciousness' replaced with Observer Coupling / observer back-action nomenclature throughout
+- 2026-04-16 2026-04-16: The_First_Age_Ainulindale_Conjecture.txt — 'Consciousness' replaced with Observer Coupling / observer back-action nomenclature throughout
+- 2026-04-16 2026-04-16: Ainulindale_Conjecture_Cited.html — 'Consciousness' replaced with Observer Coupling / observer back-action nomenclature throughout
+- 2026-04-16 2026-04-16: Ainulindale_Conjecture_Cited.txt — 'Consciousness' replaced with Observer Coupling / observer back-action nomenclature throughout
+- 2026-04-16 2026-04-16: README.md — Hyperwebster Indexing System section added; layer-by-layer verified data; SQL benchmark target noted
+- 2026-04-16 2026-04-16: SMNNIP_TODO.txt — Section 8 added: Hyperwebster/Hypergallery integration + Qt/C++ port roadmap
+- 2026-04-16 2026-04-16: HYPERINDEX_CONJECTURE_DRAFT.txt — Palantír Conjecture rough draft; algebra-native addressing; First Age provenance document
+- 2026-04-16 2026-04-16: SMNNIP_TODO.txt — Section 7 added: Hyperindex Conjecture (Second Age tasks)
+- 2026-04-16 2026-04-16: PRIMER_FOR_CLAUDE_CODE_20260416.txt — full project context primer for Claude Code, pre-travel snapshot
+- 2026-04-16 2026-04-16: COMMIT_HISTORY.txt — full file provenance record, commit protocol established
+- 2026-04-16 2026-04-16: README.md — precision engineering framing, IP notice, travel notice, narrative removed, repo structure updated
+- 2026-04-16 Archive: TheMasterKeyOfReality.txt -> paper/TheMasterKeyOfReality.txt
+- 2026-04-16 Archive: SMNNT_complete.txt -> paper/SMNNIP_preprint.txt
+- 2026-04-16 Archive: The_First_Age_Ainulindale_Conjecture.html -> conjecture/The_First_Age_Ainulindale_Conjecture.html
+- 2026-04-16 Archive: The_First_Age_Ainulindale_Conjecture.txt -> conjecture/The_First_Age_Ainulindale_Conjecture.txt
+- 2026-04-16 Archive: Gemini_Deep_SMNNIP_Web_Page.html -> review/Gemini_Deep_SMNNIP_Web_Page.html
+- 2026-04-16 Archive: Gemini_Deep_Web_Page.html -> review/Gemini_Deep_Web_Page.html
+- 2026-04-16 Archive: Gemini_Deep_Thoughts.txt -> review/Gemini_Deep_Thoughts.txt
+- 2026-04-16 Archive: Gemini_Deep_SMNNIP_Thoughts.txt -> review/Gemini_Deep_SMNNIP_Thoughts.txt
+- 2026-04-16 Archive: Gemini_Deep_SMNNIP_Report.txt -> review/Gemini_Deep_SMNNIP_Report.txt
+- 2026-04-16 Archive: Gemini_Deep_Report.txt -> review/Gemini_Deep_Report.txt
+- 2026-04-16 Archive: Gemini_Revised_EHS.py -> code/gemini/Gemini_Revised_EHS.py
+- 2026-04-16 Archive: smnnt_substrate_tf.py -> code/substrate/smnnt_substrate_tf.py
+- 2026-04-16 Archive: smnnt_substrate_pure.py -> code/substrate/smnnt_substrate_pure.py
+- 2026-04-16 Archive: returned_smnnip_full_tower.py -> code/core/returned_smnnip_full_tower.py
+- 2026-04-16 Archive: smnnip_test_tf.py -> code/core/smnnip_test_tf.py
+- 2026-04-16 Archive: smnnip_test_pure.py -> code/core/smnnip_test_pure.py
+- 2026-04-16 Archive: smnnip_lagrangian_tf.py -> code/core/smnnip_lagrangian_tf.py
+- 2026-04-16 Archive: smnnip_inversion_engine.py -> code/core/smnnip_inversion_engine.py
+- 2026-04-16 Archive: smnnip_full_tower.py -> code/core/smnnip_full_tower.py
+- 2026-04-16 Archive: smnnip_derivation_tf.py -> code/core/smnnip_derivation_tf.py
+- 2026-04-16 Archive: smnnip_derivation_pure.py -> code/core/smnnip_derivation_pure.py
+- 2026-04-16 Archive: outreach_challenges.txt -> outreach/outreach_challenges.txt
+- 2026-04-16 Archive: proposed-analogous-UFT.txt -> paper/proposed-analogous-UFT.txt
+- 2026-04-16 Archive: thebigquestion.txt -> paper/thebigquestion_primer.txt
+- 2026-04-16 Archive: SMNNIP_TODO.txt -> paper/SMNNIP_TODO.txt
+- 2026-04-16 Archive: SMNNIP_Ainulindale_Conclusion.txt -> paper/SMNNIP_Ainulindale_Conclusion.txt
+- 2026-04-16 Provenance: Archive of all session primers prior to 2026-04-16 — 7 primers spanning 2026-04-07 to 2026-04-13, recovered from conversation history
+- 2026-04-16 First Age: Session primer — constants/decoherence orders — 2026-04-16 — provenance record
+- 2026-04-16 First Age: Session primer — Dilator/Contractor unification — 2026-04-16 — provenance record
+- 2026-04-16 First Age: Session primer — Void/Lattice/ManyWorlds — 2026-04-16 — provenance record
+- 2026-04-15 First Age: Add Origin narrative and naming rationale to README, author Cody Michael Allison
+- 2026-04-15 First Age: Name as structure constant — Ainulindale naming rationale
+- 2026-04-15 First Age: Add Origin narrative, author Cody Michael Allison
+- 2026-04-15 First Age: Add METHODOLOGY.md reference to ROADMAP structure
+- 2026-04-15 First Age: Session primer — BCE, conformal horizon, T transform, entropy/inertia, sc boundary constant
+- 2026-04-15 First Age: Add sc as precision boundary constant, entropy/inertia connections, Penrose reference
+- 2026-04-15 First Age: Add METHODOLOGY.md — Boundary Constraint Engineering, conformal horizon navigation, BCE framework
+- 2026-04-15 First Age: Add ROADMAP.md — timeline, age structure, open problems, session protocol
+- 2026-04-15 First Age: Add T Transform Conjecture (FLAG T2) — Hilbert-Pólya via SMNNIP
+- 2026-04-15 Add context primer: Hilbert Laplacian / T Transform / Sonification — 2026-04-15
+- 2026-04-15 Add Electron Orbitals composition
+- 2026-04-15 Add Beginning of Light composition — Hydrogen Recombination
+- 2026-04-15 Add Mars / Strong Force composition — Movement I
+- 2026-04-15 Add Ainulindale Sonification Engine — Movement I
+- 2026-04-15 Add outreach emails — First Age researcher and communicator contacts
+- 2026-04-15 First Age — Initial commit
