@@ -55,6 +55,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [156_vapmip_pass_and_the_monad_status.md](156_vapmip_pass_and_the_monad_status.md) | **2026-12-15** — The VAPMIP pass: the Monad measured (the 19-number vector resolves 1,276 classes; genre 0.39 against 0.17 chance and 0.44 for a plain semantic-field count; sense choice 0.55 against 0.68 for the first sense; replies depend on the prompt's words, ignore order), ratings of its components, findings, where the machinery lands |
 | [157_the_demarrais_box_kite_engine.md](157_the_demarrais_box_kite_engine.md) | **2026-12-17** — The de Marrais box-kite engine: why it was built, how, what of the printed statements did not hold, what is not built |
 | [158_literature_authors_and_publication_readiness.md](158_literature_authors_and_publication_readiness.md) | **2026-12-17** — Literature, the authors cited and where each is used; the JOSS spec per repository; the release rule; open items (visibility of VAPMIP and POE, attestations, uniqueness checks) |
+| [159_the_hamiltonian_reading_hllm_hammer_and_the_window.md](159_the_hamiltonian_reading_hllm_hammer_and_the_window.md) | **2026-12-17** — The Hamiltonian reading: Hamiltonian LLMs and HAMMER measured against the window and the Euler top; the window mechanics of `ptol.c`; six conclusions; Hamiltonian fields as a proposal |
 
 ## Provenance & Citations
 
