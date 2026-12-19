@@ -56,6 +56,7 @@ Last updated: 2026-11-16 (pages 137–138 added; overhaul complete for every pag
 | [157_the_demarrais_box_kite_engine.md](157_the_demarrais_box_kite_engine.md) | **2026-12-17** — The de Marrais box-kite engine: why it was built, how, what of the printed statements did not hold, what is not built |
 | [158_literature_authors_and_publication_readiness.md](158_literature_authors_and_publication_readiness.md) | **2026-12-17** — Literature, the authors cited and where each is used; the JOSS spec per repository; the release rule; open items (visibility of VAPMIP and POE, attestations, uniqueness checks) |
 | [159_the_hamiltonian_reading_hllm_hammer_and_the_window.md](159_the_hamiltonian_reading_hllm_hammer_and_the_window.md) | **2026-12-17** — The Hamiltonian reading: Hamiltonian LLMs and HAMMER measured against the window and the Euler top; the window mechanics of `ptol.c`; six conclusions; Hamiltonian fields as a proposal |
+| [160_lagrangian_to_hamiltonian_which_lagrangians_have_one.md](160_lagrangian_to_hamiltonian_which_lagrangians_have_one.md) | **2026-12-18** — Legendre transform of every project Lagrangian (L_NN as coded is singular; L_NN+kinetic and L_SM give ½\|π\|²+hat; L_dynamic proxy has explicit time dependence, comoving h conserved; L_(I\|O) is singular, H ≡ 0) and the test of whether Ĥ_RB (scalar form) is the dual of L_NN: it is not (predictions registered first; one miss, P6, chased to step error) |
 
 ## Provenance & Citations
 
